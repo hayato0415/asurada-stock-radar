@@ -2,9 +2,9 @@
   "status": "ok",
   "ok": true,
   "validationVersion": "ai-validation-v1",
-  "generatedAt": "2026-11-30T02:07:08+08:00",
-  "generated_at": "2026-11-30T02:07:25+08:00",
-  "latest_trade_date": "2026-11-27",
+  "generatedAt": "2026-12-01T01:29:52+08:00",
+  "generated_at": "2026-12-01T01:32:58+08:00",
+  "latest_trade_date": "2026-11-30",
   "portfolioRule": "Each first-entry signal cycle is equally weighted and held for a fixed number of valid individual-stock trading days.",
   "calculationDisclosure": {
     "weighting": "Daily equal weight among active first-entry signals.",
@@ -24,7 +24,7 @@
   "holding5": {
     "holdingDays": 5,
     "status": "price_data_incomplete",
-    "signalCount": 579,
+    "signalCount": 588,
     "incompleteSignalCount": 2,
     "incompleteSignals": [
       {
@@ -71,7 +71,7 @@
     "missingPriceRule": "A held position with an official no-trade or unknown-coverage session invalidates the aggregate curve; prices are never carried forward.",
     "summary": {
       "status": "price_data_incomplete",
-      "signalCount": 579,
+      "signalCount": 588,
       "rowsCount": 0,
       "grossReturn": null,
       "netReturn": null,
@@ -85,7 +85,7 @@
   "holding20": {
     "holdingDays": 20,
     "status": "price_data_incomplete",
-    "signalCount": 576,
+    "signalCount": 585,
     "incompleteSignalCount": 5,
     "incompleteSignals": [
       {
@@ -168,7 +168,7 @@
     "missingPriceRule": "A held position with an official no-trade or unknown-coverage session invalidates the aggregate curve; prices are never carried forward.",
     "summary": {
       "status": "price_data_incomplete",
-      "signalCount": 576,
+      "signalCount": 585,
       "rowsCount": 0,
       "grossReturn": null,
       "netReturn": null,
@@ -179,7 +179,7 @@
       "recent20": null
     }
   },
-  "run_id": "46293191456",
-  "data_version": "20261127-0207",
+  "run_id": "46473529946",
+  "data_version": "20261130-0132",
   "source_pipeline": "update_all_site_data"
 }
