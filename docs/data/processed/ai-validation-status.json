@@ -2,17 +2,17 @@
   "status": "warning",
   "ok": true,
   "validationVersion": "ai-validation-v1",
-  "generatedAt": "2026-12-04T01:03:23+08:00",
-  "generated_at": "2026-12-04T01:03:57+08:00",
-  "latestValidationUpdateTime": "2026-12-04T01:03:23+08:00",
-  "latestSignalDate": "2026-12-03",
-  "latestEntryDate": "2026-12-03",
-  "latestPriceDate": "2026-12-03",
-  "latestBenchmarkDate": "2026-12-03",
-  "latest_trade_date": "2026-12-03",
-  "completedSignals": 474,
-  "trackingSignals": 136,
-  "d20CompletedSignals": 474,
+  "generatedAt": "2026-12-05T02:19:30+08:00",
+  "generated_at": "2026-12-05T02:20:25+08:00",
+  "latestValidationUpdateTime": "2026-12-05T02:19:30+08:00",
+  "latestSignalDate": "2026-12-04",
+  "latestEntryDate": "2026-12-04",
+  "latestPriceDate": "2026-12-04",
+  "latestBenchmarkDate": "2026-12-04",
+  "latest_trade_date": "2026-12-04",
+  "completedSignals": 481,
+  "trackingSignals": 137,
+  "d20CompletedSignals": 481,
   "missingPriceCount": 0,
   "missingBenchmarkCount": 0,
   "snapshotCoverageGapCount": 4,
@@ -74,20 +74,116 @@
       "source": "TWSE TAIEX MI_5MINS_HIST",
       "period": "2026-12",
       "ok": true,
-      "rows": 3,
+      "rows": 4,
       "url": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?date=20261201&response=json",
       "error": ""
     },
     {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-12-03",
+      "source": "TWSE exact daily quotes",
+      "period": "2026-07-23",
       "ok": true,
-      "rows": 13759,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F03&id=&response=json",
+      "rows": 1333,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260723&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-07-24",
+      "ok": true,
+      "rows": 1334,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260724&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-07-27",
+      "ok": true,
+      "rows": 1334,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260727&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-07-28",
+      "ok": true,
+      "rows": 1335,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260728&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-07-29",
+      "ok": true,
+      "rows": 1335,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260729&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-07-30",
+      "ok": true,
+      "rows": 1335,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260730&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-07-31",
+      "ok": true,
+      "rows": 1335,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260731&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-08-03",
+      "ok": true,
+      "rows": 1338,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260803&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-08-04",
+      "ok": true,
+      "rows": 1338,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260804&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-08-06",
+      "ok": true,
+      "rows": 1338,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260806&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-08-20",
+      "ok": true,
+      "rows": 1337,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260820&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-08-25",
+      "ok": true,
+      "rows": 1339,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260825&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TPEX exact daily quotes",
+      "period": "2026-12-04",
+      "ok": true,
+      "rows": 13712,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F04&id=&response=json",
       "error": ""
     }
   ],
-  "run_id": "47157583013",
-  "data_version": "20261203-0103",
+  "run_id": "47395708692",
+  "data_version": "20261204-0220",
   "source_pipeline": "update_all_site_data"
 }
