@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-05 02:18",
+  "updated_at": "2026-12-05 22:44",
   "source": {
     "stock_master": "data/processed/stocks_master.json",
     "stock_metrics": "data/processed/stock_metrics_daily.json",
@@ -16,7 +16,7 @@
     "revenue_matched": 1986,
     "eps_matched": 0,
     "gross_margin_matched": 0,
-    "news_event_count": 132,
+    "news_event_count": 177,
     "manual_membership_count": 0,
     "missing_theme": [],
     "missing_quote": [
@@ -1597,12 +1597,12 @@
           "trade_price": 4220.0,
           "change_pct": 0.48,
           "volume": 6120797,
-          "turnover_rate_pct": 7.09,
+          "turnover_rate_pct": 7.08,
           "turnover_billion": 258.298,
           "revenue_yoy_pct": 515.81,
           "eps": null,
           "gross_margin_pct": null,
-          "total_score": 59.2,
+          "total_score": 59.1,
           "source_types": [
             "ai",
             "master"
@@ -14509,3164 +14509,6 @@
       "rank": 4
     },
     {
-      "theme": "公司重大訊息",
-      "theme_change_pct": -1.19,
-      "turnover_billion": 1713.96,
-      "up_count": 32,
-      "limit_up_count": 5,
-      "beneficiary_count": 119,
-      "high_score_news_count": 0,
-      "avg_ai_score": 38.5,
-      "source_types": [
-        "news"
-      ],
-      "source_labels": [
-        "新聞事件"
-      ],
-      "beneficiary_stocks": [
-        {
-          "symbol": "4576",
-          "name": "大銀微系統",
-          "market": "上市",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 237.0,
-          "change_pct": 3.95,
-          "volume": 12290867,
-          "turnover_rate_pct": 10.26,
-          "turnover_billion": 29.129,
-          "revenue_yoy_pct": 68.75,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 66.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 68.75%；漲跌 3.95%；週轉率 10.26%"
-        },
-        {
-          "symbol": "6148",
-          "name": "驊宏資",
-          "market": "上櫃",
-          "industry": "資訊服務業",
-          "theme": "公司重大訊息",
-          "trade_price": 57.6,
-          "change_pct": 9.92,
-          "volume": 4429127,
-          "turnover_rate_pct": null,
-          "turnover_billion": 2.551,
-          "revenue_yoy_pct": 145.1,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 64.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 145.10%；漲跌 9.92%"
-        },
-        {
-          "symbol": "3715",
-          "name": "定穎投控",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 160.0,
-          "change_pct": -6.98,
-          "volume": 29508104,
-          "turnover_rate_pct": 10.41,
-          "turnover_billion": 47.213,
-          "revenue_yoy_pct": 121.47,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 63.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 121.47%；漲跌 -6.98%；週轉率 10.41%"
-        },
-        {
-          "symbol": "2465",
-          "name": "麗臺",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 125.0,
-          "change_pct": -6.72,
-          "volume": 10385830,
-          "turnover_rate_pct": 11.06,
-          "turnover_billion": 12.982,
-          "revenue_yoy_pct": 340.58,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 58.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 340.58%；漲跌 -6.72%；週轉率 11.06%"
-        },
-        {
-          "symbol": "1591",
-          "name": "駿吉-KY",
-          "market": "上櫃",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 34.05,
-          "change_pct": 3.5,
-          "volume": 583275,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.199,
-          "revenue_yoy_pct": 525.55,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 56.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 525.55%；漲跌 3.50%"
-        },
-        {
-          "symbol": "6264",
-          "name": "富裔",
-          "market": "上櫃",
-          "industry": "建材營造業",
-          "theme": "公司重大訊息",
-          "trade_price": 6.0,
-          "change_pct": 0.0,
-          "volume": 42000,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.003,
-          "revenue_yoy_pct": 1632.59,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 55.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 1632.59%；漲跌 0.00%"
-        },
-        {
-          "symbol": "3443",
-          "name": "創意",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 6730.0,
-          "change_pct": 1.66,
-          "volume": 3782640,
-          "turnover_rate_pct": 2.82,
-          "turnover_billion": 254.572,
-          "revenue_yoy_pct": 126.96,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 52.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 126.96%；漲跌 1.66%；週轉率 2.82%"
-        },
-        {
-          "symbol": "6179",
-          "name": "亞通",
-          "market": "上櫃",
-          "industry": "其他業",
-          "theme": "公司重大訊息",
-          "trade_price": 27.95,
-          "change_pct": 2.38,
-          "volume": 3538799,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.989,
-          "revenue_yoy_pct": 152.23,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 51.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 152.23%；漲跌 2.38%"
-        },
-        {
-          "symbol": "6617",
-          "name": "共信-KY",
-          "market": "上櫃",
-          "industry": "生技醫療業",
-          "theme": "公司重大訊息",
-          "trade_price": 91.2,
-          "change_pct": -4.7,
-          "volume": 312542,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.285,
-          "revenue_yoy_pct": 397.28,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 51.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 397.28%；漲跌 -4.70%"
-        },
-        {
-          "symbol": "2408",
-          "name": "南亞科",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 358.5,
-          "change_pct": -2.85,
-          "volume": 44842065,
-          "turnover_rate_pct": 1.3,
-          "turnover_billion": 160.759,
-          "revenue_yoy_pct": 487.73,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 50.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 487.73%；漲跌 -2.85%；週轉率 1.30%"
-        },
-        {
-          "symbol": "2337",
-          "name": "旺宏",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 71.8,
-          "change_pct": -3.36,
-          "volume": 32898679,
-          "turnover_rate_pct": 1.66,
-          "turnover_billion": 23.621,
-          "revenue_yoy_pct": 217.19,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 50.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 217.19%；漲跌 -3.36%；週轉率 1.66%"
-        },
-        {
-          "symbol": "5529",
-          "name": "鉅陞",
-          "market": "上櫃",
-          "industry": "建材營造業",
-          "theme": "公司重大訊息",
-          "trade_price": 19.05,
-          "change_pct": 4.38,
-          "volume": 214891,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.041,
-          "revenue_yoy_pct": 16853.54,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 50.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 16853.54%；漲跌 4.38%"
-        },
-        {
-          "symbol": "6596",
-          "name": "寬宏藝術",
-          "market": "上櫃",
-          "industry": "文化創意業",
-          "theme": "公司重大訊息",
-          "trade_price": 97.0,
-          "change_pct": -2.51,
-          "volume": 316821,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.307,
-          "revenue_yoy_pct": 231.66,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 49.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 231.66%；漲跌 -2.51%"
-        },
-        {
-          "symbol": "3037",
-          "name": "欣興",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 788.0,
-          "change_pct": -4.6,
-          "volume": 38510998,
-          "turnover_rate_pct": 2.34,
-          "turnover_billion": 303.467,
-          "revenue_yoy_pct": 67.62,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 49.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 67.62%；漲跌 -4.60%；週轉率 2.34%"
-        },
-        {
-          "symbol": "6223",
-          "name": "旺矽",
-          "market": "上櫃",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 4955.0,
-          "change_pct": -2.08,
-          "volume": 1143199,
-          "turnover_rate_pct": null,
-          "turnover_billion": 56.646,
-          "revenue_yoy_pct": 92.73,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 48.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 92.73%；漲跌 -2.08%"
-        },
-        {
-          "symbol": "4977",
-          "name": "眾達-KY",
-          "market": "上市",
-          "industry": "通信網路業",
-          "theme": "公司重大訊息",
-          "trade_price": 136.5,
-          "change_pct": -5.21,
-          "volume": 5035706,
-          "turnover_rate_pct": 5.53,
-          "turnover_billion": 6.874,
-          "revenue_yoy_pct": 117.36,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 48.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 117.36%；漲跌 -5.21%；週轉率 5.53%"
-        },
-        {
-          "symbol": "3693",
-          "name": "營邦",
-          "market": "上櫃",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 510.0,
-          "change_pct": -5.73,
-          "volume": 1196349,
-          "turnover_rate_pct": null,
-          "turnover_billion": 6.101,
-          "revenue_yoy_pct": 231.87,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 47.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 231.87%；漲跌 -5.73%"
-        },
-        {
-          "symbol": "2605",
-          "name": "新興",
-          "market": "上市",
-          "industry": "航運業",
-          "theme": "公司重大訊息",
-          "trade_price": 31.55,
-          "change_pct": -0.63,
-          "volume": 1714099,
-          "turnover_rate_pct": 0.29,
-          "turnover_billion": 0.541,
-          "revenue_yoy_pct": 91.69,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 47.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 91.69%；漲跌 -0.63%；週轉率 0.29%"
-        },
-        {
-          "symbol": "8093",
-          "name": "保銳",
-          "market": "上櫃",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 21.9,
-          "change_pct": -0.23,
-          "volume": 10106,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.002,
-          "revenue_yoy_pct": 205.24,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 46.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 205.24%；漲跌 -0.23%"
-        },
-        {
-          "symbol": "6739",
-          "name": "竹陞科技",
-          "market": "上櫃",
-          "industry": "其他電子業",
-          "theme": "公司重大訊息",
-          "trade_price": 688.0,
-          "change_pct": -4.18,
-          "volume": 108113,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.744,
-          "revenue_yoy_pct": 94.95,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 45.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 94.95%；漲跌 -4.18%"
-        },
-        {
-          "symbol": "1517",
-          "name": "利奇",
-          "market": "上市",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 10.15,
-          "change_pct": 6.28,
-          "volume": 616684,
-          "turnover_rate_pct": 0.28,
-          "turnover_billion": 0.063,
-          "revenue_yoy_pct": 36.19,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 45.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 36.19%；漲跌 6.28%；週轉率 0.28%"
-        },
-        {
-          "symbol": "3711",
-          "name": "日月光投控",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 579.0,
-          "change_pct": -1.53,
-          "volume": 25233312,
-          "turnover_rate_pct": 0.56,
-          "turnover_billion": 146.101,
-          "revenue_yoy_pct": 47.13,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 45.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 47.13%；漲跌 -1.53%；週轉率 0.56%"
-        },
-        {
-          "symbol": "2615",
-          "name": "萬海",
-          "market": "上市",
-          "industry": "航運業",
-          "theme": "公司重大訊息",
-          "trade_price": 104.0,
-          "change_pct": -2.35,
-          "volume": 9042839,
-          "turnover_rate_pct": 0.32,
-          "turnover_billion": 9.405,
-          "revenue_yoy_pct": 124.36,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 45.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 124.36%；漲跌 -2.35%；週轉率 0.32%"
-        },
-        {
-          "symbol": "3374",
-          "name": "精材",
-          "market": "上櫃",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 362.0,
-          "change_pct": -4.99,
-          "volume": 13441697,
-          "turnover_rate_pct": null,
-          "turnover_billion": 48.659,
-          "revenue_yoy_pct": 38.98,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 44.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 38.98%；漲跌 -4.99%"
-        },
-        {
-          "symbol": "3691",
-          "name": "碩禾",
-          "market": "上櫃",
-          "industry": "光電業",
-          "theme": "公司重大訊息",
-          "trade_price": 131.5,
-          "change_pct": -2.95,
-          "volume": 598492,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.787,
-          "revenue_yoy_pct": 59.21,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 44.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 59.21%；漲跌 -2.95%"
-        },
-        {
-          "symbol": "3356",
-          "name": "奇偶",
-          "market": "上市",
-          "industry": "光電業",
-          "theme": "公司重大訊息",
-          "trade_price": 64.3,
-          "change_pct": 9.91,
-          "volume": 1089192,
-          "turnover_rate_pct": 1.59,
-          "turnover_billion": 0.7,
-          "revenue_yoy_pct": 23.59,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 44.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 23.59%；漲跌 9.91%；週轉率 1.59%"
-        },
-        {
-          "symbol": "2308",
-          "name": "台達電",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 1200.0,
-          "change_pct": -2.83,
-          "volume": 25816341,
-          "turnover_rate_pct": 0.99,
-          "turnover_billion": 309.796,
-          "revenue_yoy_pct": 30.12,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 44.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 30.12%；漲跌 -2.83%；週轉率 0.99%"
-        },
-        {
-          "symbol": "7767",
-          "name": "仁大資訊",
-          "market": "上櫃",
-          "industry": "資訊服務業",
-          "theme": "公司重大訊息",
-          "trade_price": 74.8,
-          "change_pct": 10.0,
-          "volume": 4087249,
-          "turnover_rate_pct": null,
-          "turnover_billion": 3.057,
-          "revenue_yoy_pct": -1.53,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 44.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -1.53%；漲跌 10.00%"
-        },
-        {
-          "symbol": "6691",
-          "name": "洋基工程",
-          "market": "上市",
-          "industry": "其他電子業",
-          "theme": "公司重大訊息",
-          "trade_price": 555.0,
-          "change_pct": 0.54,
-          "volume": 437567,
-          "turnover_rate_pct": 0.33,
-          "turnover_billion": 2.428,
-          "revenue_yoy_pct": 136.26,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 136.26%；漲跌 0.54%；週轉率 0.33%"
-        },
-        {
-          "symbol": "2636",
-          "name": "台驊控股",
-          "market": "上市",
-          "industry": "航運業",
-          "theme": "公司重大訊息",
-          "trade_price": 71.6,
-          "change_pct": -0.56,
-          "volume": 215627,
-          "turnover_rate_pct": 0.15,
-          "turnover_billion": 0.154,
-          "revenue_yoy_pct": 125.54,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 125.54%；漲跌 -0.56%；週轉率 0.15%"
-        },
-        {
-          "symbol": "2324",
-          "name": "仁寶",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 26.3,
-          "change_pct": -2.05,
-          "volume": 39986776,
-          "turnover_rate_pct": 0.91,
-          "turnover_billion": 10.517,
-          "revenue_yoy_pct": 40.75,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 40.75%；漲跌 -2.05%；週轉率 0.91%"
-        },
-        {
-          "symbol": "6147",
-          "name": "頎邦",
-          "market": "上櫃",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 141.5,
-          "change_pct": -5.67,
-          "volume": 16319917,
-          "turnover_rate_pct": null,
-          "turnover_billion": 23.093,
-          "revenue_yoy_pct": 33.04,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 33.04%；漲跌 -5.67%"
-        },
-        {
-          "symbol": "2609",
-          "name": "陽明",
-          "market": "上市",
-          "industry": "航運業",
-          "theme": "公司重大訊息",
-          "trade_price": 57.7,
-          "change_pct": -1.03,
-          "volume": 5637386,
-          "turnover_rate_pct": 0.16,
-          "turnover_billion": 3.253,
-          "revenue_yoy_pct": 82.45,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 82.45%；漲跌 -1.03%；週轉率 0.16%"
-        },
-        {
-          "symbol": "3141",
-          "name": "晶宏",
-          "market": "上櫃",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 61.8,
-          "change_pct": -4.19,
-          "volume": 1083539,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.67,
-          "revenue_yoy_pct": 53.97,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 53.97%；漲跌 -4.19%"
-        },
-        {
-          "symbol": "3527",
-          "name": "聚積",
-          "market": "上櫃",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 39.3,
-          "change_pct": 9.62,
-          "volume": 284407,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.112,
-          "revenue_yoy_pct": -10.01,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -10.01%；漲跌 9.62%"
-        },
-        {
-          "symbol": "7856",
-          "name": "漢測",
-          "market": "上櫃",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 1910.0,
-          "change_pct": -3.54,
-          "volume": 881778,
-          "turnover_rate_pct": null,
-          "turnover_billion": 16.842,
-          "revenue_yoy_pct": 61.88,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 43.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 61.88%；漲跌 -3.54%"
-        },
-        {
-          "symbol": "6570",
-          "name": "維田",
-          "market": "上櫃",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 41.1,
-          "change_pct": -1.44,
-          "volume": 32152,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.013,
-          "revenue_yoy_pct": 28.47,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 42.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 28.47%；漲跌 -1.44%"
-        },
-        {
-          "symbol": "8421",
-          "name": "旭源",
-          "market": "上櫃",
-          "industry": "其他業",
-          "theme": "公司重大訊息",
-          "trade_price": 13.75,
-          "change_pct": 0.36,
-          "volume": 24861,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.003,
-          "revenue_yoy_pct": 25.67,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 42.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 25.67%；漲跌 0.36%"
-        },
-        {
-          "symbol": "4540",
-          "name": "全球傳動",
-          "market": "上市",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 54.5,
-          "change_pct": -1.62,
-          "volume": 6100439,
-          "turnover_rate_pct": 5.3,
-          "turnover_billion": 3.325,
-          "revenue_yoy_pct": 11.48,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 42.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 11.48%；漲跌 -1.62%；週轉率 5.30%"
-        },
-        {
-          "symbol": "6122",
-          "name": "擎邦",
-          "market": "上櫃",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 53.8,
-          "change_pct": 1.51,
-          "volume": 281780,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.152,
-          "revenue_yoy_pct": 39.84,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 39.84%；漲跌 1.51%"
-        },
-        {
-          "symbol": "6282",
-          "name": "康舒",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 35.9,
-          "change_pct": -2.71,
-          "volume": 16382171,
-          "turnover_rate_pct": 1.91,
-          "turnover_billion": 5.881,
-          "revenue_yoy_pct": 32.3,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 32.30%；漲跌 -2.71%；週轉率 1.91%"
-        },
-        {
-          "symbol": "6446",
-          "name": "藥華藥",
-          "market": "上市",
-          "industry": "生技醫療業",
-          "theme": "公司重大訊息",
-          "trade_price": 1250.0,
-          "change_pct": -3.1,
-          "volume": 1734375,
-          "turnover_rate_pct": 0.41,
-          "turnover_billion": 21.68,
-          "revenue_yoy_pct": 102.02,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 102.02%；漲跌 -3.10%；週轉率 0.41%"
-        },
-        {
-          "symbol": "5704",
-          "name": "老爺知",
-          "market": "上櫃",
-          "industry": "觀光餐旅",
-          "theme": "公司重大訊息",
-          "trade_price": 20.45,
-          "change_pct": -0.97,
-          "volume": 18500,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.004,
-          "revenue_yoy_pct": 3.26,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 3.26%；漲跌 -0.97%"
-        },
-        {
-          "symbol": "3710",
-          "name": "連展投控",
-          "market": "上櫃",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 6.3,
-          "change_pct": 0.16,
-          "volume": 66534,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.004,
-          "revenue_yoy_pct": 27.81,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 27.81%；漲跌 0.16%"
-        },
-        {
-          "symbol": "8440",
-          "name": "綠電",
-          "market": "上櫃",
-          "industry": "綠能環保",
-          "theme": "公司重大訊息",
-          "trade_price": 18.75,
-          "change_pct": -0.27,
-          "volume": 15842,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.003,
-          "revenue_yoy_pct": 29.5,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 29.50%；漲跌 -0.27%"
-        },
-        {
-          "symbol": "6141",
-          "name": "柏承",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 30.5,
-          "change_pct": -3.94,
-          "volume": 744094,
-          "turnover_rate_pct": 0.83,
-          "turnover_billion": 0.227,
-          "revenue_yoy_pct": 83.8,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 83.80%；漲跌 -3.94%；週轉率 0.83%"
-        },
-        {
-          "symbol": "2351",
-          "name": "順德",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 125.5,
-          "change_pct": -4.56,
-          "volume": 1881478,
-          "turnover_rate_pct": 0.97,
-          "turnover_billion": 2.361,
-          "revenue_yoy_pct": 80.94,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 80.94%；漲跌 -4.56%；週轉率 0.97%"
-        },
-        {
-          "symbol": "2323",
-          "name": "中環",
-          "market": "上市",
-          "industry": "光電業",
-          "theme": "公司重大訊息",
-          "trade_price": 11.3,
-          "change_pct": 0.44,
-          "volume": 9313385,
-          "turnover_rate_pct": 0.95,
-          "turnover_billion": 1.052,
-          "revenue_yoy_pct": 32.39,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 41.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 32.39%；漲跌 0.44%；週轉率 0.95%"
-        },
-        {
-          "symbol": "1727",
-          "name": "中華化",
-          "market": "上市",
-          "industry": "化學工業",
-          "theme": "公司重大訊息",
-          "trade_price": 72.4,
-          "change_pct": -2.82,
-          "volume": 887937,
-          "turnover_rate_pct": 0.69,
-          "turnover_billion": 0.643,
-          "revenue_yoy_pct": 69.97,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 40.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 69.97%；漲跌 -2.82%；週轉率 0.69%"
-        },
-        {
-          "symbol": "5243",
-          "name": "乙盛-KY",
-          "market": "上市",
-          "industry": "光電業",
-          "theme": "公司重大訊息",
-          "trade_price": 81.1,
-          "change_pct": -2.99,
-          "volume": 1368706,
-          "turnover_rate_pct": 0.81,
-          "turnover_billion": 1.11,
-          "revenue_yoy_pct": 64.66,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 39.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 64.66%；漲跌 -2.99%；週轉率 0.81%"
-        },
-        {
-          "symbol": "2505",
-          "name": "國揚",
-          "market": "上市",
-          "industry": "建材營造業",
-          "theme": "公司重大訊息",
-          "trade_price": 16.5,
-          "change_pct": 0.3,
-          "volume": 82500,
-          "turnover_rate_pct": 0.02,
-          "turnover_billion": 0.014,
-          "revenue_yoy_pct": 110081.11,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 39.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 110081.11%；漲跌 0.30%；週轉率 0.02%"
-        },
-        {
-          "symbol": "4770",
-          "name": "上品",
-          "market": "上市",
-          "industry": "化學工業",
-          "theme": "公司重大訊息",
-          "trade_price": 253.0,
-          "change_pct": -1.36,
-          "volume": 295264,
-          "turnover_rate_pct": 0.37,
-          "turnover_billion": 0.747,
-          "revenue_yoy_pct": 79.26,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 39.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 79.26%；漲跌 -1.36%；週轉率 0.37%"
-        },
-        {
-          "symbol": "3044",
-          "name": "健鼎",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 515.0,
-          "change_pct": -3.92,
-          "volume": 2476312,
-          "turnover_rate_pct": 0.47,
-          "turnover_billion": 12.753,
-          "revenue_yoy_pct": 70.33,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 39.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 70.33%；漲跌 -3.92%；週轉率 0.47%"
-        },
-        {
-          "symbol": "2031",
-          "name": "新光鋼",
-          "market": "上市",
-          "industry": "鋼鐵工業",
-          "theme": "公司重大訊息",
-          "trade_price": 41.65,
-          "change_pct": -0.12,
-          "volume": 409887,
-          "turnover_rate_pct": 0.13,
-          "turnover_billion": 0.171,
-          "revenue_yoy_pct": 56.19,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 38.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 56.19%；漲跌 -0.12%；週轉率 0.13%"
-        },
-        {
-          "symbol": "2880",
-          "name": "華南金",
-          "market": "上市",
-          "industry": "金融保險業",
-          "theme": "公司重大訊息",
-          "trade_price": 41.95,
-          "change_pct": 0.84,
-          "volume": 14935569,
-          "turnover_rate_pct": 0.11,
-          "turnover_billion": 6.265,
-          "revenue_yoy_pct": 5.0,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 38.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 5.00%；漲跌 0.84%；週轉率 0.11%"
-        },
-        {
-          "symbol": "3567",
-          "name": "逸昌",
-          "market": "上櫃",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 22.65,
-          "change_pct": -0.66,
-          "volume": 13927,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.003,
-          "revenue_yoy_pct": 8.83,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 38.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 8.83%；漲跌 -0.66%"
-        },
-        {
-          "symbol": "2352",
-          "name": "佳世達",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 26.4,
-          "change_pct": 2.13,
-          "volume": 7813068,
-          "turnover_rate_pct": 0.49,
-          "turnover_billion": 2.063,
-          "revenue_yoy_pct": 13.47,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 38.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 13.47%；漲跌 2.13%；週轉率 0.49%"
-        },
-        {
-          "symbol": "6165",
-          "name": "浪凡",
-          "market": "上市",
-          "industry": "數位雲端",
-          "theme": "公司重大訊息",
-          "trade_price": 37.7,
-          "change_pct": 1.89,
-          "volume": 314983,
-          "turnover_rate_pct": 0.41,
-          "turnover_billion": 0.119,
-          "revenue_yoy_pct": 24.49,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 38.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 24.49%；漲跌 1.89%；週轉率 0.41%"
-        },
-        {
-          "symbol": "6918",
-          "name": "愛派司",
-          "market": "上市",
-          "industry": "生技醫療業",
-          "theme": "公司重大訊息",
-          "trade_price": 75.0,
-          "change_pct": 2.6,
-          "volume": 70819,
-          "turnover_rate_pct": 0.2,
-          "turnover_billion": 0.053,
-          "revenue_yoy_pct": 29.82,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 37.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 29.82%；漲跌 2.60%；週轉率 0.20%"
-        },
-        {
-          "symbol": "6215",
-          "name": "和椿",
-          "market": "上市",
-          "industry": "其他電子業",
-          "theme": "公司重大訊息",
-          "trade_price": 74.0,
-          "change_pct": -3.65,
-          "volume": 847399,
-          "turnover_rate_pct": 1.02,
-          "turnover_billion": 0.627,
-          "revenue_yoy_pct": 51.96,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 37.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 51.96%；漲跌 -3.65%；週轉率 1.02%"
-        },
-        {
-          "symbol": "3666",
-          "name": "光耀",
-          "market": "上櫃",
-          "industry": "光電業",
-          "theme": "公司重大訊息",
-          "trade_price": 23.6,
-          "change_pct": 2.16,
-          "volume": 33401,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.008,
-          "revenue_yoy_pct": -61.16,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 37.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -61.16%；漲跌 2.16%"
-        },
-        {
-          "symbol": "6870",
-          "name": "騰雲",
-          "market": "上櫃",
-          "industry": "數位雲端",
-          "theme": "公司重大訊息",
-          "trade_price": 624.0,
-          "change_pct": -5.31,
-          "volume": 1536844,
-          "turnover_rate_pct": null,
-          "turnover_billion": 9.59,
-          "revenue_yoy_pct": 35.64,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 37.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 35.64%；漲跌 -5.31%"
-        },
-        {
-          "symbol": "2637",
-          "name": "慧洋-KY",
-          "market": "上市",
-          "industry": "航運業",
-          "theme": "公司重大訊息",
-          "trade_price": 92.2,
-          "change_pct": -0.65,
-          "volume": 1817897,
-          "turnover_rate_pct": 0.24,
-          "turnover_billion": 1.676,
-          "revenue_yoy_pct": 31.25,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 37.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 31.25%；漲跌 -0.65%；週轉率 0.24%"
-        },
-        {
-          "symbol": "5287",
-          "name": "數字",
-          "market": "上櫃",
-          "industry": "數位雲端",
-          "theme": "公司重大訊息",
-          "trade_price": 119.5,
-          "change_pct": -0.42,
-          "volume": 52664,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.063,
-          "revenue_yoy_pct": 1.64,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 37.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 1.64%；漲跌 -0.42%"
-        },
-        {
-          "symbol": "4938",
-          "name": "和碩",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 84.2,
-          "change_pct": -2.77,
-          "volume": 3790743,
-          "turnover_rate_pct": 0.14,
-          "turnover_billion": 3.192,
-          "revenue_yoy_pct": 59.62,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 36.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 59.62%；漲跌 -2.77%；週轉率 0.14%"
-        },
-        {
-          "symbol": "7769",
-          "name": "鴻勁",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 3375.0,
-          "change_pct": -5.99,
-          "volume": 991736,
-          "turnover_rate_pct": 0.55,
-          "turnover_billion": 33.471,
-          "revenue_yoy_pct": 78.8,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 36.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 78.80%；漲跌 -5.99%；週轉率 0.55%"
-        },
-        {
-          "symbol": "6768",
-          "name": "志強-KY",
-          "market": "上市",
-          "industry": "運動休閒",
-          "theme": "公司重大訊息",
-          "trade_price": 57.0,
-          "change_pct": 0.18,
-          "volume": 201453,
-          "turnover_rate_pct": 0.1,
-          "turnover_billion": 0.115,
-          "revenue_yoy_pct": 17.6,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 36.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 17.60%；漲跌 0.18%；週轉率 0.10%"
-        },
-        {
-          "symbol": "3489",
-          "name": "森寶",
-          "market": "上櫃",
-          "industry": "建材營造業",
-          "theme": "公司重大訊息",
-          "trade_price": 22.5,
-          "change_pct": 0.0,
-          "volume": 22000,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.005,
-          "revenue_yoy_pct": 0.81,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 36.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 0.81%；漲跌 0.00%"
-        },
-        {
-          "symbol": "4123",
-          "name": "晟德",
-          "market": "上櫃",
-          "industry": "生技醫療業",
-          "theme": "公司重大訊息",
-          "trade_price": 24.8,
-          "change_pct": -0.2,
-          "volume": 647059,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.16,
-          "revenue_yoy_pct": 6.07,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 36.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 6.07%；漲跌 -0.20%"
-        },
-        {
-          "symbol": "7715",
-          "name": "裕山",
-          "market": "上櫃",
-          "industry": "綠能環保",
-          "theme": "公司重大訊息",
-          "trade_price": 21.0,
-          "change_pct": -4.98,
-          "volume": 40290,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.008,
-          "revenue_yoy_pct": -8.08,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 35.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -8.08%；漲跌 -4.98%"
-        },
-        {
-          "symbol": "2436",
-          "name": "偉詮電",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 50.0,
-          "change_pct": 1.52,
-          "volume": 4031399,
-          "turnover_rate_pct": 1.82,
-          "turnover_billion": 2.016,
-          "revenue_yoy_pct": 7.57,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 35.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 7.57%；漲跌 1.52%；週轉率 1.82%"
-        },
-        {
-          "symbol": "6474",
-          "name": "華豫寧",
-          "market": "上櫃",
-          "industry": "電子通路業",
-          "theme": "公司重大訊息",
-          "trade_price": 33.05,
-          "change_pct": -0.15,
-          "volume": 21134,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.007,
-          "revenue_yoy_pct": 0.16,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 35.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 0.16%；漲跌 -0.15%"
-        },
-        {
-          "symbol": "8444",
-          "name": "綠河-KY",
-          "market": "上櫃",
-          "industry": "其他業",
-          "theme": "公司重大訊息",
-          "trade_price": 3.05,
-          "change_pct": 5.17,
-          "volume": 45908,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.001,
-          "revenue_yoy_pct": -77.76,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 35.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -77.76%；漲跌 5.17%"
-        },
-        {
-          "symbol": "2313",
-          "name": "華通",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 217.0,
-          "change_pct": -7.86,
-          "volume": 13732124,
-          "turnover_rate_pct": 1.11,
-          "turnover_billion": 29.799,
-          "revenue_yoy_pct": 24.74,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 35.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 24.74%；漲跌 -7.86%；週轉率 1.11%"
-        },
-        {
-          "symbol": "2365",
-          "name": "昆盈",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 22.5,
-          "change_pct": 0.0,
-          "volume": 977609,
-          "turnover_rate_pct": 0.44,
-          "turnover_billion": 0.22,
-          "revenue_yoy_pct": 39.59,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 35.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 39.59%；漲跌 0.00%；週轉率 0.44%"
-        },
-        {
-          "symbol": "4178",
-          "name": "永笙-KY",
-          "market": "上市",
-          "industry": "生技醫療業",
-          "theme": "公司重大訊息",
-          "trade_price": 12.65,
-          "change_pct": 1.2,
-          "volume": 35000,
-          "turnover_rate_pct": 0.02,
-          "turnover_billion": 0.004,
-          "revenue_yoy_pct": 15.99,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 35.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 15.99%；漲跌 1.20%；週轉率 0.02%"
-        },
-        {
-          "symbol": "6584",
-          "name": "南俊國際",
-          "market": "上櫃",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 301.0,
-          "change_pct": -4.44,
-          "volume": 434040,
-          "turnover_rate_pct": null,
-          "turnover_billion": 1.306,
-          "revenue_yoy_pct": 12.87,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 34.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 12.87%；漲跌 -4.44%"
-        },
-        {
-          "symbol": "2241",
-          "name": "艾姆勒",
-          "market": "上市",
-          "industry": "汽車工業",
-          "theme": "公司重大訊息",
-          "trade_price": 29.4,
-          "change_pct": -2.33,
-          "volume": 583026,
-          "turnover_rate_pct": 0.56,
-          "turnover_billion": 0.171,
-          "revenue_yoy_pct": 18.58,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 34.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 18.58%；漲跌 -2.33%；週轉率 0.56%"
-        },
-        {
-          "symbol": "3379",
-          "name": "彬台",
-          "market": "上櫃",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 30.3,
-          "change_pct": -1.46,
-          "volume": 2674723,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.81,
-          "revenue_yoy_pct": -75.89,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 33.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -75.89%；漲跌 -1.46%"
-        },
-        {
-          "symbol": "6184",
-          "name": "大豐電",
-          "market": "上市",
-          "industry": "其他業",
-          "theme": "公司重大訊息",
-          "trade_price": 36.8,
-          "change_pct": 3.52,
-          "volume": 114815,
-          "turnover_rate_pct": 0.07,
-          "turnover_billion": 0.042,
-          "revenue_yoy_pct": -0.38,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 33.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -0.38%；漲跌 3.52%；週轉率 0.07%"
-        },
-        {
-          "symbol": "5222",
-          "name": "全訊",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 77.1,
-          "change_pct": -1.66,
-          "volume": 161227,
-          "turnover_rate_pct": 0.16,
-          "turnover_billion": 0.124,
-          "revenue_yoy_pct": -16.41,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 33.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -16.41%；漲跌 -1.66%；週轉率 0.16%"
-        },
-        {
-          "symbol": "2923",
-          "name": "鼎固-KY",
-          "market": "上市",
-          "industry": "建材營造業",
-          "theme": "公司重大訊息",
-          "trade_price": 32.9,
-          "change_pct": -7.19,
-          "volume": 53735,
-          "turnover_rate_pct": 0.0,
-          "turnover_billion": 0.018,
-          "revenue_yoy_pct": 80.13,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 33.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 80.13%；漲跌 -7.19%；週轉率 0.00%"
-        },
-        {
-          "symbol": "3491",
-          "name": "昇達科",
-          "market": "上櫃",
-          "industry": "通信網路業",
-          "theme": "公司重大訊息",
-          "trade_price": 1620.0,
-          "change_pct": -9.75,
-          "volume": 3223568,
-          "turnover_rate_pct": null,
-          "turnover_billion": 52.222,
-          "revenue_yoy_pct": 20.05,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 33.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 20.05%；漲跌 -9.75%"
-        },
-        {
-          "symbol": "1616",
-          "name": "億泰",
-          "market": "上市",
-          "industry": "電器電纜",
-          "theme": "公司重大訊息",
-          "trade_price": 15.0,
-          "change_pct": -0.99,
-          "volume": 176195,
-          "turnover_rate_pct": 0.09,
-          "turnover_billion": 0.026,
-          "revenue_yoy_pct": 22.39,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 33.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 22.39%；漲跌 -0.99%；週轉率 0.09%"
-        },
-        {
-          "symbol": "5512",
-          "name": "力麒",
-          "market": "上櫃",
-          "industry": "建材營造業",
-          "theme": "公司重大訊息",
-          "trade_price": 6.07,
-          "change_pct": -0.82,
-          "volume": 289228,
-          "turnover_rate_pct": null,
-          "turnover_billion": 0.018,
-          "revenue_yoy_pct": -8.25,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 32.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -8.25%；漲跌 -0.82%"
-        },
-        {
-          "symbol": "6415",
-          "name": "矽力*-KY",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 337.0,
-          "change_pct": -7.16,
-          "volume": 3038288,
-          "turnover_rate_pct": 0.78,
-          "turnover_billion": 10.239,
-          "revenue_yoy_pct": 47.17,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 32.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 47.17%；漲跌 -7.16%；週轉率 0.78%"
-        },
-        {
-          "symbol": "2731",
-          "name": "雄獅",
-          "market": "上市",
-          "industry": "觀光餐旅",
-          "theme": "公司重大訊息",
-          "trade_price": 129.0,
-          "change_pct": -0.77,
-          "volume": 156293,
-          "turnover_rate_pct": 0.17,
-          "turnover_billion": 0.202,
-          "revenue_yoy_pct": 2.73,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 32.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 2.73%；漲跌 -0.77%；週轉率 0.17%"
-        },
-        {
-          "symbol": "3040",
-          "name": "遠見",
-          "market": "上市",
-          "industry": "其他業",
-          "theme": "公司重大訊息",
-          "trade_price": 21.7,
-          "change_pct": -1.59,
-          "volume": 659428,
-          "turnover_rate_pct": 1.0,
-          "turnover_billion": 0.143,
-          "revenue_yoy_pct": 15.73,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 32.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 15.73%；漲跌 -1.59%；週轉率 1.00%"
-        },
-        {
-          "symbol": "9918",
-          "name": "欣天然",
-          "market": "上市",
-          "industry": "油電燃氣業",
-          "theme": "公司重大訊息",
-          "trade_price": 41.5,
-          "change_pct": -0.6,
-          "volume": 1174,
-          "turnover_rate_pct": 0.0,
-          "turnover_billion": 0.0,
-          "revenue_yoy_pct": 6.52,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 32.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 6.52%；漲跌 -0.60%；週轉率 0.00%"
-        },
-        {
-          "symbol": "2886",
-          "name": "兆豐金",
-          "market": "上市",
-          "industry": "金融保險業",
-          "theme": "公司重大訊息",
-          "trade_price": 47.45,
-          "change_pct": -1.15,
-          "volume": 15169500,
-          "turnover_rate_pct": 0.1,
-          "turnover_billion": 7.198,
-          "revenue_yoy_pct": -9.56,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 32.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -9.56%；漲跌 -1.15%；週轉率 0.10%"
-        },
-        {
-          "symbol": "4766",
-          "name": "南寶",
-          "market": "上市",
-          "industry": "化學工業",
-          "theme": "公司重大訊息",
-          "trade_price": 289.5,
-          "change_pct": -1.7,
-          "volume": 143600,
-          "turnover_rate_pct": 0.12,
-          "turnover_billion": 0.416,
-          "revenue_yoy_pct": 17.33,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 32.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 17.33%；漲跌 -1.70%；週轉率 0.12%"
-        },
-        {
-          "symbol": "8374",
-          "name": "羅昇",
-          "market": "上市",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 61.6,
-          "change_pct": -0.48,
-          "volume": 912745,
-          "turnover_rate_pct": 0.81,
-          "turnover_billion": 0.562,
-          "revenue_yoy_pct": 4.41,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 31.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 4.41%；漲跌 -0.48%；週轉率 0.81%"
-        },
-        {
-          "symbol": "6908",
-          "name": "宏碁遊戲-創",
-          "market": "上市",
-          "industry": "電子通路業",
-          "theme": "公司重大訊息",
-          "trade_price": 30.0,
-          "change_pct": -0.5,
-          "volume": 134008,
-          "turnover_rate_pct": 0.36,
-          "turnover_billion": 0.04,
-          "revenue_yoy_pct": -2.95,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 31.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -2.95%；漲跌 -0.50%；週轉率 0.36%"
-        },
-        {
-          "symbol": "6901",
-          "name": "鑽石投資",
-          "market": "上市",
-          "industry": "其他業",
-          "theme": "公司重大訊息",
-          "trade_price": 13.4,
-          "change_pct": 9.84,
-          "volume": 1317683,
-          "turnover_rate_pct": 0.15,
-          "turnover_billion": 0.177,
-          "revenue_yoy_pct": -447.81,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 31.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -447.81%；漲跌 9.84%；週轉率 0.15%"
-        },
-        {
-          "symbol": "3515",
-          "name": "華擎",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 179.0,
-          "change_pct": -0.28,
-          "volume": 224378,
-          "turnover_rate_pct": 0.18,
-          "turnover_billion": 0.402,
-          "revenue_yoy_pct": 23.16,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 31.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 23.16%；漲跌 -0.28%；週轉率 0.18%"
-        },
-        {
-          "symbol": "2633",
-          "name": "台灣高鐵",
-          "market": "上市",
-          "industry": "航運業",
-          "theme": "公司重大訊息",
-          "trade_price": 24.9,
-          "change_pct": -1.78,
-          "volume": 5341182,
-          "turnover_rate_pct": 0.09,
-          "turnover_billion": 1.33,
-          "revenue_yoy_pct": -3.7,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 31.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -3.70%；漲跌 -1.78%；週轉率 0.09%"
-        },
-        {
-          "symbol": "8163",
-          "name": "達方",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 23.35,
-          "change_pct": -0.21,
-          "volume": 583489,
-          "turnover_rate_pct": 0.21,
-          "turnover_billion": 0.136,
-          "revenue_yoy_pct": -3.08,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 30.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -3.08%；漲跌 -0.21%；週轉率 0.21%"
-        },
-        {
-          "symbol": "1909",
-          "name": "榮成",
-          "market": "上市",
-          "industry": "造紙工業",
-          "theme": "公司重大訊息",
-          "trade_price": 8.03,
-          "change_pct": -2.07,
-          "volume": 1954281,
-          "turnover_rate_pct": 0.15,
-          "turnover_billion": 0.157,
-          "revenue_yoy_pct": 10.29,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 30.6,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 10.29%；漲跌 -2.07%；週轉率 0.15%"
-        },
-        {
-          "symbol": "2364",
-          "name": "倫飛",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 45.85,
-          "change_pct": -0.33,
-          "volume": 144200,
-          "turnover_rate_pct": 0.25,
-          "turnover_billion": 0.066,
-          "revenue_yoy_pct": 13.58,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 30.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 13.58%；漲跌 -0.33%；週轉率 0.25%"
-        },
-        {
-          "symbol": "4804",
-          "name": "大略-KY",
-          "market": "上櫃",
-          "industry": "觀光餐旅",
-          "theme": "公司重大訊息",
-          "trade_price": null,
-          "change_pct": null,
-          "volume": null,
-          "turnover_rate_pct": null,
-          "turnover_billion": null,
-          "revenue_yoy_pct": -96.74,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 30.1,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -96.74%"
-        },
-        {
-          "symbol": "6949",
-          "name": "沛爾*-創",
-          "market": "上市",
-          "industry": "生技醫療業",
-          "theme": "公司重大訊息",
-          "trade_price": 39.7,
-          "change_pct": -6.37,
-          "volume": 4351621,
-          "turnover_rate_pct": 0.33,
-          "turnover_billion": 1.728,
-          "revenue_yoy_pct": 3.25,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 29.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 3.25%；漲跌 -6.37%；週轉率 0.33%"
-        },
-        {
-          "symbol": "2889",
-          "name": "國票金",
-          "market": "上市",
-          "industry": "金融保險業",
-          "theme": "公司重大訊息",
-          "trade_price": 14.45,
-          "change_pct": 0.0,
-          "volume": 5643532,
-          "turnover_rate_pct": 0.15,
-          "turnover_billion": 0.815,
-          "revenue_yoy_pct": -8.59,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 29.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -8.59%；漲跌 0.00%；週轉率 0.15%"
-        },
-        {
-          "symbol": "1626",
-          "name": "艾美特-KY",
-          "market": "上市",
-          "industry": "電器電纜",
-          "theme": "公司重大訊息",
-          "trade_price": 9.28,
-          "change_pct": 0.65,
-          "volume": 78668,
-          "turnover_rate_pct": 0.05,
-          "turnover_billion": 0.007,
-          "revenue_yoy_pct": -16.58,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 29.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -16.58%；漲跌 0.65%；週轉率 0.05%"
-        },
-        {
-          "symbol": "1527",
-          "name": "鑽全",
-          "market": "上市",
-          "industry": "電機機械",
-          "theme": "公司重大訊息",
-          "trade_price": 26.85,
-          "change_pct": 0.19,
-          "volume": 112189,
-          "turnover_rate_pct": 0.08,
-          "turnover_billion": 0.03,
-          "revenue_yoy_pct": 5.3,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 29.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 5.30%；漲跌 0.19%；週轉率 0.08%"
-        },
-        {
-          "symbol": "2388",
-          "name": "威盛",
-          "market": "上市",
-          "industry": "半導體業",
-          "theme": "公司重大訊息",
-          "trade_price": 51.1,
-          "change_pct": -0.58,
-          "volume": 2218131,
-          "turnover_rate_pct": 0.41,
-          "turnover_billion": 1.133,
-          "revenue_yoy_pct": -22.59,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 29.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -22.59%；漲跌 -0.58%；週轉率 0.41%"
-        },
-        {
-          "symbol": "3455",
-          "name": "由田",
-          "market": "上櫃",
-          "industry": "光電業",
-          "theme": "公司重大訊息",
-          "trade_price": 152.5,
-          "change_pct": -4.98,
-          "volume": 1454452,
-          "turnover_rate_pct": null,
-          "turnover_billion": 2.218,
-          "revenue_yoy_pct": -17.96,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 28.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -17.96%；漲跌 -4.98%"
-        },
-        {
-          "symbol": "2887",
-          "name": "台新新光金",
-          "market": "上市",
-          "industry": "金融保險業",
-          "theme": "公司重大訊息",
-          "trade_price": 21.5,
-          "change_pct": 0.0,
-          "volume": 11350,
-          "turnover_rate_pct": 0.0,
-          "turnover_billion": 0.002,
-          "revenue_yoy_pct": -56.12,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 27.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -56.12%；漲跌 0.00%；週轉率 0.00%"
-        },
-        {
-          "symbol": "6657",
-          "name": "華安",
-          "market": "上市",
-          "industry": "生技醫療業",
-          "theme": "公司重大訊息",
-          "trade_price": 32.25,
-          "change_pct": 1.42,
-          "volume": 67696,
-          "turnover_rate_pct": 0.08,
-          "turnover_billion": 0.022,
-          "revenue_yoy_pct": -66.11,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 26.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -66.11%；漲跌 1.42%；週轉率 0.08%"
-        },
-        {
-          "symbol": "5864",
-          "name": "致和證",
-          "market": "上櫃",
-          "industry": "金融保險業",
-          "theme": "公司重大訊息",
-          "trade_price": 22.4,
-          "change_pct": -8.38,
-          "volume": 7783370,
-          "turnover_rate_pct": null,
-          "turnover_billion": 1.743,
-          "revenue_yoy_pct": -358.24,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 26.4,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -358.24%；漲跌 -8.38%"
-        },
-        {
-          "symbol": "2534",
-          "name": "宏盛",
-          "market": "上市",
-          "industry": "建材營造業",
-          "theme": "公司重大訊息",
-          "trade_price": 14.6,
-          "change_pct": 0.34,
-          "volume": 431261,
-          "turnover_rate_pct": 0.09,
-          "turnover_billion": 0.063,
-          "revenue_yoy_pct": -40.9,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 26.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -40.90%；漲跌 0.34%；週轉率 0.09%"
-        },
-        {
-          "symbol": "2485",
-          "name": "兆赫",
-          "market": "上市",
-          "industry": "通信網路業",
-          "theme": "公司重大訊息",
-          "trade_price": 36.35,
-          "change_pct": -2.15,
-          "volume": 3786221,
-          "turnover_rate_pct": 1.19,
-          "turnover_billion": 1.376,
-          "revenue_yoy_pct": -72.69,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 25.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -72.69%；漲跌 -2.15%；週轉率 1.19%"
-        },
-        {
-          "symbol": "6005",
-          "name": "群益證",
-          "market": "上市",
-          "industry": "金融保險業",
-          "theme": "公司重大訊息",
-          "trade_price": 24.6,
-          "change_pct": -3.15,
-          "volume": 3576541,
-          "turnover_rate_pct": 0.15,
-          "turnover_billion": 0.88,
-          "revenue_yoy_pct": -8.81,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 25.7,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -8.81%；漲跌 -3.15%；週轉率 0.15%"
-        },
-        {
-          "symbol": "6715",
-          "name": "嘉基",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 305.5,
-          "change_pct": -5.42,
-          "volume": 723895,
-          "turnover_rate_pct": 0.97,
-          "turnover_billion": 2.211,
-          "revenue_yoy_pct": -5.94,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 25.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -5.94%；漲跌 -5.42%；週轉率 0.97%"
-        },
-        {
-          "symbol": "3092",
-          "name": "鴻碩",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 15.0,
-          "change_pct": 0.33,
-          "volume": 125056,
-          "turnover_rate_pct": 0.12,
-          "turnover_billion": 0.019,
-          "revenue_yoy_pct": -51.43,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 24.3,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -51.43%；漲跌 0.33%；週轉率 0.12%"
-        },
-        {
-          "symbol": "3149",
-          "name": "正達",
-          "market": "上市",
-          "industry": "光電業",
-          "theme": "公司重大訊息",
-          "trade_price": 65.0,
-          "change_pct": -4.41,
-          "volume": 3731587,
-          "turnover_rate_pct": 1.3,
-          "turnover_billion": 2.426,
-          "revenue_yoy_pct": -31.76,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 23.8,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -31.76%；漲跌 -4.41%；週轉率 1.30%"
-        },
-        {
-          "symbol": "2915",
-          "name": "潤泰全",
-          "market": "上市",
-          "industry": "貿易百貨業",
-          "theme": "公司重大訊息",
-          "trade_price": 50.1,
-          "change_pct": -1.38,
-          "volume": 1260053,
-          "turnover_rate_pct": 0.11,
-          "turnover_billion": 0.631,
-          "revenue_yoy_pct": -48.36,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 23.2,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -48.36%；漲跌 -1.38%；週轉率 0.11%"
-        },
-        {
-          "symbol": "5215",
-          "name": "科嘉-KY",
-          "market": "上市",
-          "industry": "電腦及週邊設備業",
-          "theme": "公司重大訊息",
-          "trade_price": 30.55,
-          "change_pct": -1.29,
-          "volume": 25198,
-          "turnover_rate_pct": 0.04,
-          "turnover_billion": 0.008,
-          "revenue_yoy_pct": -28.47,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 22.9,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -28.47%；漲跌 -1.29%；週轉率 0.04%"
-        },
-        {
-          "symbol": "3518",
-          "name": "柏騰",
-          "market": "上市",
-          "industry": "其他電子業",
-          "theme": "公司重大訊息",
-          "trade_price": 33.75,
-          "change_pct": -6.25,
-          "volume": 1619290,
-          "turnover_rate_pct": 1.58,
-          "turnover_billion": 0.547,
-          "revenue_yoy_pct": -29.43,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 22.0,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -29.43%；漲跌 -6.25%；週轉率 1.58%"
-        },
-        {
-          "symbol": "3011",
-          "name": "今皓",
-          "market": "上市",
-          "industry": "電子零組件業",
-          "theme": "公司重大訊息",
-          "trade_price": 8.2,
-          "change_pct": -3.53,
-          "volume": 338896,
-          "turnover_rate_pct": 0.26,
-          "turnover_billion": 0.028,
-          "revenue_yoy_pct": -28.26,
-          "eps": null,
-          "gross_margin_pct": null,
-          "total_score": 21.5,
-          "source_types": [
-            "news"
-          ],
-          "source_labels": [
-            "新聞事件"
-          ],
-          "roles": [
-            "beneficiary"
-          ],
-          "reason": "新聞事件帶動；營收年增 -28.26%；漲跌 -3.53%；週轉率 0.26%"
-        }
-      ],
-      "theme_score": 32.1,
-      "leader_stocks": [
-        {
-          "symbol": "4576",
-          "name": "大銀微系統"
-        },
-        {
-          "symbol": "6148",
-          "name": "驊宏資"
-        },
-        {
-          "symbol": "3715",
-          "name": "定穎投控"
-        },
-        {
-          "symbol": "2465",
-          "name": "麗臺"
-        },
-        {
-          "symbol": "1591",
-          "name": "駿吉-KY"
-        }
-      ],
-      "low_base_stocks": [
-        {
-          "symbol": "3715",
-          "name": "定穎投控"
-        },
-        {
-          "symbol": "2465",
-          "name": "麗臺"
-        },
-        {
-          "symbol": "6617",
-          "name": "共信-KY"
-        },
-        {
-          "symbol": "2408",
-          "name": "南亞科"
-        },
-        {
-          "symbol": "2337",
-          "name": "旺宏"
-        }
-      ],
-      "rank": 5
-    },
-    {
       "theme": "通信網路業",
       "theme_change_pct": -0.91,
       "turnover_billion": 579.79,
@@ -20306,7 +17148,7 @@
           "name": "統新"
         }
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "theme": "電腦及週邊設備業",
@@ -23480,7 +20322,7 @@
           "name": "新盛力"
         }
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "theme": "生技醫療業",
@@ -28026,7 +24868,7 @@
           "name": "上亞科技"
         }
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "theme": "農業科技業",
@@ -28188,7 +25030,7 @@
           "name": "達邦蛋白"
         }
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "theme": "文化創意業",
@@ -28982,7 +25824,7 @@
           "name": "鈊象"
         }
       ],
-      "rank": 10
+      "rank": 9
     },
     {
       "theme": "居家生活",
@@ -30084,7 +26926,7 @@
           "name": "寶雅*"
         }
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "theme": "其他業",
@@ -32782,7 +29624,7 @@
           "name": "淳紳"
         }
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "theme": "電機機械",
@@ -35702,6 +32544,3164 @@
         {
           "symbol": "3226",
           "name": "龍鋒"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "theme": "公司重大訊息",
+      "theme_change_pct": -1.39,
+      "turnover_billion": 700.6,
+      "up_count": 26,
+      "limit_up_count": 0,
+      "beneficiary_count": 119,
+      "high_score_news_count": 0,
+      "avg_ai_score": 36.4,
+      "source_types": [
+        "news"
+      ],
+      "source_labels": [
+        "新聞事件"
+      ],
+      "beneficiary_stocks": [
+        {
+          "symbol": "3701",
+          "name": "大眾控",
+          "market": "上市",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 61.0,
+          "change_pct": 0.0,
+          "volume": 9814626,
+          "turnover_rate_pct": 4.15,
+          "turnover_billion": 5.987,
+          "revenue_yoy_pct": 93.95,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 56.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 93.95%；漲跌 0.00%；週轉率 4.15%"
+        },
+        {
+          "symbol": "6576",
+          "name": "逸達",
+          "market": "上櫃",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 69.0,
+          "change_pct": -1.15,
+          "volume": 26314,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.018,
+          "revenue_yoy_pct": 397.48,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 54.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 397.48%；漲跌 -1.15%"
+        },
+        {
+          "symbol": "8446",
+          "name": "華研",
+          "market": "上櫃",
+          "industry": "文化創意業",
+          "theme": "公司重大訊息",
+          "trade_price": 82.4,
+          "change_pct": -0.12,
+          "volume": 16203,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.013,
+          "revenue_yoy_pct": 57.82,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 51.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 57.82%；漲跌 -0.12%"
+        },
+        {
+          "symbol": "6462",
+          "name": "神盾",
+          "market": "上櫃",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 80.6,
+          "change_pct": 7.61,
+          "volume": 3382360,
+          "turnover_rate_pct": null,
+          "turnover_billion": 2.726,
+          "revenue_yoy_pct": 45.02,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 50.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 45.02%；漲跌 7.61%"
+        },
+        {
+          "symbol": "4919",
+          "name": "新唐",
+          "market": "上市",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 107.5,
+          "change_pct": 6.97,
+          "volume": 13919958,
+          "turnover_rate_pct": 3.08,
+          "turnover_billion": 14.964,
+          "revenue_yoy_pct": 17.72,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 50.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 17.72%；漲跌 6.97%；週轉率 3.08%"
+        },
+        {
+          "symbol": "3219",
+          "name": "倚強科",
+          "market": "上櫃",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 87.8,
+          "change_pct": 0.23,
+          "volume": 598044,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.525,
+          "revenue_yoy_pct": 195.31,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 49.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 195.31%；漲跌 0.23%"
+        },
+        {
+          "symbol": "6725",
+          "name": "矽科宏晟",
+          "market": "上櫃",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 175.5,
+          "change_pct": -5.65,
+          "volume": 258578,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.454,
+          "revenue_yoy_pct": 72.2,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 49.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 72.20%；漲跌 -5.65%"
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "market": "上市",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 164.0,
+          "change_pct": -1.8,
+          "volume": 16184694,
+          "turnover_rate_pct": 0.47,
+          "turnover_billion": 26.543,
+          "revenue_yoy_pct": 117.56,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 48.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 117.56%；漲跌 -1.80%；週轉率 0.47%"
+        },
+        {
+          "symbol": "3693",
+          "name": "營邦",
+          "market": "上櫃",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 510.0,
+          "change_pct": -5.73,
+          "volume": 1196349,
+          "turnover_rate_pct": null,
+          "turnover_billion": 6.101,
+          "revenue_yoy_pct": 231.87,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 47.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 231.87%；漲跌 -5.73%"
+        },
+        {
+          "symbol": "4735",
+          "name": "豪展",
+          "market": "上櫃",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 31.8,
+          "change_pct": 0.63,
+          "volume": 14287,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.005,
+          "revenue_yoy_pct": 61.48,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 47.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 61.48%；漲跌 0.63%"
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "market": "上市",
+          "industry": "航運業",
+          "theme": "公司重大訊息",
+          "trade_price": 266.5,
+          "change_pct": -1.11,
+          "volume": 9970915,
+          "turnover_rate_pct": 0.46,
+          "turnover_billion": 26.572,
+          "revenue_yoy_pct": 96.13,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 47.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 96.13%；漲跌 -1.11%；週轉率 0.46%"
+        },
+        {
+          "symbol": "4502",
+          "name": "健信",
+          "market": "上櫃",
+          "industry": "電機機械",
+          "theme": "公司重大訊息",
+          "trade_price": 16.05,
+          "change_pct": -0.62,
+          "volume": 2018,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.0,
+          "revenue_yoy_pct": 67.13,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 46.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 67.13%；漲跌 -0.62%"
+        },
+        {
+          "symbol": "4413",
+          "name": "飛寶企業",
+          "market": "上櫃",
+          "industry": "紡織纖維",
+          "theme": "公司重大訊息",
+          "trade_price": 16.7,
+          "change_pct": 3.73,
+          "volume": 7016,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.001,
+          "revenue_yoy_pct": -4.5,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 46.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -4.50%；漲跌 3.73%"
+        },
+        {
+          "symbol": "2367",
+          "name": "燿華",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 42.7,
+          "change_pct": -7.17,
+          "volume": 31897781,
+          "turnover_rate_pct": 4.52,
+          "turnover_billion": 13.62,
+          "revenue_yoy_pct": 21.34,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 45.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 21.34%；漲跌 -7.17%；週轉率 4.52%"
+        },
+        {
+          "symbol": "6674",
+          "name": "鋐寶科技",
+          "market": "上市",
+          "industry": "通信網路業",
+          "theme": "公司重大訊息",
+          "trade_price": 18.4,
+          "change_pct": 0.0,
+          "volume": 23149,
+          "turnover_rate_pct": 0.03,
+          "turnover_billion": 0.004,
+          "revenue_yoy_pct": 60.03,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 45.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 60.03%；漲跌 0.00%；週轉率 0.03%"
+        },
+        {
+          "symbol": "6928",
+          "name": "攸泰科技",
+          "market": "上市",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 42.45,
+          "change_pct": -3.74,
+          "volume": 87978,
+          "turnover_rate_pct": 0.1,
+          "turnover_billion": 0.037,
+          "revenue_yoy_pct": 130.87,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 45.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 130.87%；漲跌 -3.74%；週轉率 0.10%"
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "market": "上市",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 579.0,
+          "change_pct": -1.53,
+          "volume": 25233312,
+          "turnover_rate_pct": 0.56,
+          "turnover_billion": 146.101,
+          "revenue_yoy_pct": 47.13,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 45.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 47.13%；漲跌 -1.53%；週轉率 0.56%"
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "market": "上市",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 223.0,
+          "change_pct": -2.19,
+          "volume": 23049416,
+          "turnover_rate_pct": 0.16,
+          "turnover_billion": 51.4,
+          "revenue_yoy_pct": 45.73,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 45.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 45.73%；漲跌 -2.19%；週轉率 0.16%"
+        },
+        {
+          "symbol": "3665",
+          "name": "貿聯-KY",
+          "market": "上市",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 1665.0,
+          "change_pct": -6.98,
+          "volume": 3832850,
+          "turnover_rate_pct": 1.92,
+          "turnover_billion": 63.817,
+          "revenue_yoy_pct": 79.99,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 44.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 79.99%；漲跌 -6.98%；週轉率 1.92%"
+        },
+        {
+          "symbol": "2547",
+          "name": "日勝生",
+          "market": "上市",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 9.12,
+          "change_pct": -0.65,
+          "volume": 379960,
+          "turnover_rate_pct": 0.04,
+          "turnover_billion": 0.035,
+          "revenue_yoy_pct": 193.21,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 44.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 193.21%；漲跌 -0.65%；週轉率 0.04%"
+        },
+        {
+          "symbol": "3288",
+          "name": "點晶",
+          "market": "上櫃",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 16.5,
+          "change_pct": 1.85,
+          "volume": 61032,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.01,
+          "revenue_yoy_pct": 52.07,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 43.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 52.07%；漲跌 1.85%"
+        },
+        {
+          "symbol": "6182",
+          "name": "合晶",
+          "market": "上櫃",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 69.8,
+          "change_pct": -5.8,
+          "volume": 20759123,
+          "turnover_rate_pct": null,
+          "turnover_billion": 14.49,
+          "revenue_yoy_pct": 20.22,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 43.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 20.22%；漲跌 -5.80%"
+        },
+        {
+          "symbol": "5536",
+          "name": "聖暉*",
+          "market": "上櫃",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 694.0,
+          "change_pct": -2.25,
+          "volume": 329177,
+          "turnover_rate_pct": null,
+          "turnover_billion": 2.284,
+          "revenue_yoy_pct": 59.56,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 43.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 59.56%；漲跌 -2.25%"
+        },
+        {
+          "symbol": "8390",
+          "name": "金益鼎",
+          "market": "上櫃",
+          "industry": "綠能環保",
+          "theme": "公司重大訊息",
+          "trade_price": 70.3,
+          "change_pct": 0.0,
+          "volume": 245109,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.172,
+          "revenue_yoy_pct": 29.02,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 43.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 29.02%；漲跌 0.00%"
+        },
+        {
+          "symbol": "6570",
+          "name": "維田",
+          "market": "上櫃",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 41.1,
+          "change_pct": -1.44,
+          "volume": 32152,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.013,
+          "revenue_yoy_pct": 28.47,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 42.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 28.47%；漲跌 -1.44%"
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 406.5,
+          "change_pct": -4.35,
+          "volume": 16176417,
+          "turnover_rate_pct": 1.42,
+          "turnover_billion": 65.757,
+          "revenue_yoy_pct": 39.99,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 42.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 39.99%；漲跌 -4.35%；週轉率 1.42%"
+        },
+        {
+          "symbol": "6629",
+          "name": "泰金-KY",
+          "market": "上櫃",
+          "industry": "居家生活",
+          "theme": "公司重大訊息",
+          "trade_price": 101.0,
+          "change_pct": 0.5,
+          "volume": 2051,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.002,
+          "revenue_yoy_pct": -4.25,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 42.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -4.25%；漲跌 0.50%"
+        },
+        {
+          "symbol": "4566",
+          "name": "時碩工業",
+          "market": "上市",
+          "industry": "電機機械",
+          "theme": "公司重大訊息",
+          "trade_price": 67.1,
+          "change_pct": -0.3,
+          "volume": 1137988,
+          "turnover_rate_pct": 1.03,
+          "turnover_billion": 0.764,
+          "revenue_yoy_pct": 61.7,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 41.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 61.70%；漲跌 -0.30%；週轉率 1.03%"
+        },
+        {
+          "symbol": "2323",
+          "name": "中環",
+          "market": "上市",
+          "industry": "光電業",
+          "theme": "公司重大訊息",
+          "trade_price": 11.3,
+          "change_pct": 0.44,
+          "volume": 9313385,
+          "turnover_rate_pct": 0.95,
+          "turnover_billion": 1.052,
+          "revenue_yoy_pct": 32.39,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 41.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 32.39%；漲跌 0.44%；週轉率 0.95%"
+        },
+        {
+          "symbol": "1308",
+          "name": "亞聚",
+          "market": "上市",
+          "industry": "塑膠工業",
+          "theme": "公司重大訊息",
+          "trade_price": 11.5,
+          "change_pct": -1.71,
+          "volume": 765076,
+          "turnover_rate_pct": 0.13,
+          "turnover_billion": 0.088,
+          "revenue_yoy_pct": 48.47,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 41.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 48.47%；漲跌 -1.71%；週轉率 0.13%"
+        },
+        {
+          "symbol": "4416",
+          "name": "三圓",
+          "market": "上櫃",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 8.14,
+          "change_pct": -1.81,
+          "volume": 309498,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.025,
+          "revenue_yoy_pct": -14.06,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 40.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -14.06%；漲跌 -1.81%"
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "market": "上市",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 91.5,
+          "change_pct": -3.38,
+          "volume": 93181818,
+          "turnover_rate_pct": 0.74,
+          "turnover_billion": 85.261,
+          "revenue_yoy_pct": 18.33,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 39.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 18.33%；漲跌 -3.38%；週轉率 0.74%"
+        },
+        {
+          "symbol": "8930",
+          "name": "青鋼",
+          "market": "上櫃",
+          "industry": "鋼鐵工業",
+          "theme": "公司重大訊息",
+          "trade_price": 28.5,
+          "change_pct": 0.0,
+          "volume": 18520,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.005,
+          "revenue_yoy_pct": 14.15,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 39.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 14.15%；漲跌 0.00%"
+        },
+        {
+          "symbol": "6840",
+          "name": "東研信超",
+          "market": "上櫃",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 59.5,
+          "change_pct": -1.0,
+          "volume": 54210,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.032,
+          "revenue_yoy_pct": 23.42,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 39.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 23.42%；漲跌 -1.00%"
+        },
+        {
+          "symbol": "7736",
+          "name": "虎山",
+          "market": "上市",
+          "industry": "汽車工業",
+          "theme": "公司重大訊息",
+          "trade_price": 70.6,
+          "change_pct": 2.02,
+          "volume": 30195,
+          "turnover_rate_pct": 0.04,
+          "turnover_billion": 0.021,
+          "revenue_yoy_pct": 10.08,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 39.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 10.08%；漲跌 2.02%；週轉率 0.04%"
+        },
+        {
+          "symbol": "3303",
+          "name": "岱稜",
+          "market": "上櫃",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 50.0,
+          "change_pct": 0.0,
+          "volume": 196487,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.098,
+          "revenue_yoy_pct": 24.66,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 39.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 24.66%；漲跌 0.00%"
+        },
+        {
+          "symbol": "5603",
+          "name": "陸海",
+          "market": "上櫃",
+          "industry": "航運業",
+          "theme": "公司重大訊息",
+          "trade_price": 13.7,
+          "change_pct": 1.48,
+          "volume": 82065,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.011,
+          "revenue_yoy_pct": 1.18,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 39.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 1.18%；漲跌 1.48%"
+        },
+        {
+          "symbol": "3003",
+          "name": "健和興",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 46.65,
+          "change_pct": -0.21,
+          "volume": 211994,
+          "turnover_rate_pct": 0.14,
+          "turnover_billion": 0.099,
+          "revenue_yoy_pct": 52.47,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 38.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 52.47%；漲跌 -0.21%；週轉率 0.14%"
+        },
+        {
+          "symbol": "3305",
+          "name": "昇貿",
+          "market": "上市",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 106.0,
+          "change_pct": -3.64,
+          "volume": 2562573,
+          "turnover_rate_pct": 1.78,
+          "turnover_billion": 2.716,
+          "revenue_yoy_pct": 53.13,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 38.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 53.13%；漲跌 -3.64%；週轉率 1.78%"
+        },
+        {
+          "symbol": "6616",
+          "name": "特昇-KY",
+          "market": "上櫃",
+          "industry": "居家生活",
+          "theme": "公司重大訊息",
+          "trade_price": 6.92,
+          "change_pct": 0.44,
+          "volume": 7003,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.0,
+          "revenue_yoy_pct": -12.19,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 38.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -12.19%；漲跌 0.44%"
+        },
+        {
+          "symbol": "1305",
+          "name": "華夏",
+          "market": "上市",
+          "industry": "塑膠工業",
+          "theme": "公司重大訊息",
+          "trade_price": 10.15,
+          "change_pct": -0.49,
+          "volume": 375479,
+          "turnover_rate_pct": 0.06,
+          "turnover_billion": 0.038,
+          "revenue_yoy_pct": 46.98,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 38.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 46.98%；漲跌 -0.49%；週轉率 0.06%"
+        },
+        {
+          "symbol": "2880",
+          "name": "華南金",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 41.95,
+          "change_pct": 0.84,
+          "volume": 14935569,
+          "turnover_rate_pct": 0.11,
+          "turnover_billion": 6.265,
+          "revenue_yoy_pct": 5.0,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 38.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 5.00%；漲跌 0.84%；週轉率 0.11%"
+        },
+        {
+          "symbol": "8455",
+          "name": "大拓-KY",
+          "market": "上櫃",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 30.3,
+          "change_pct": -0.16,
+          "volume": 8355,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.003,
+          "revenue_yoy_pct": 18.46,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 38.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 18.46%；漲跌 -0.16%"
+        },
+        {
+          "symbol": "2038",
+          "name": "海光",
+          "market": "上市",
+          "industry": "鋼鐵工業",
+          "theme": "公司重大訊息",
+          "trade_price": 9.58,
+          "change_pct": 0.74,
+          "volume": 144202,
+          "turnover_rate_pct": 0.07,
+          "turnover_billion": 0.014,
+          "revenue_yoy_pct": 20.56,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 38.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 20.56%；漲跌 0.74%；週轉率 0.07%"
+        },
+        {
+          "symbol": "6918",
+          "name": "愛派司",
+          "market": "上市",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 75.0,
+          "change_pct": 2.6,
+          "volume": 70819,
+          "turnover_rate_pct": 0.2,
+          "turnover_billion": 0.053,
+          "revenue_yoy_pct": 29.82,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 29.82%；漲跌 2.60%；週轉率 0.20%"
+        },
+        {
+          "symbol": "8121",
+          "name": "越峰",
+          "market": "上櫃",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 21.55,
+          "change_pct": -1.6,
+          "volume": 171087,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.037,
+          "revenue_yoy_pct": 18.19,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 18.19%；漲跌 -1.60%"
+        },
+        {
+          "symbol": "3221",
+          "name": "台嘉碩",
+          "market": "上櫃",
+          "industry": "通信網路業",
+          "theme": "公司重大訊息",
+          "trade_price": 40.45,
+          "change_pct": -3.46,
+          "volume": 2228837,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.902,
+          "revenue_yoy_pct": 26.39,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 26.39%；漲跌 -3.46%"
+        },
+        {
+          "symbol": "8432",
+          "name": "東生華",
+          "market": "上櫃",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 64.5,
+          "change_pct": 0.31,
+          "volume": 83479,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.054,
+          "revenue_yoy_pct": 19.25,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 19.25%；漲跌 0.31%"
+        },
+        {
+          "symbol": "1605",
+          "name": "華新",
+          "market": "上市",
+          "industry": "電器電纜",
+          "theme": "公司重大訊息",
+          "trade_price": 29.65,
+          "change_pct": -2.15,
+          "volume": 13253741,
+          "turnover_rate_pct": 0.3,
+          "turnover_billion": 3.93,
+          "revenue_yoy_pct": 18.46,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 18.46%；漲跌 -2.15%；週轉率 0.30%"
+        },
+        {
+          "symbol": "6870",
+          "name": "騰雲",
+          "market": "上櫃",
+          "industry": "數位雲端",
+          "theme": "公司重大訊息",
+          "trade_price": 624.0,
+          "change_pct": -5.31,
+          "volume": 1536844,
+          "turnover_rate_pct": null,
+          "turnover_billion": 9.59,
+          "revenue_yoy_pct": 35.64,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 35.64%；漲跌 -5.31%"
+        },
+        {
+          "symbol": "2949",
+          "name": "欣新網",
+          "market": "上櫃",
+          "industry": "數位雲端",
+          "theme": "公司重大訊息",
+          "trade_price": null,
+          "change_pct": null,
+          "volume": 1,
+          "turnover_rate_pct": null,
+          "turnover_billion": null,
+          "revenue_yoy_pct": 27.69,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 27.69%"
+        },
+        {
+          "symbol": "3703",
+          "name": "欣陸",
+          "market": "上市",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 21.25,
+          "change_pct": 1.43,
+          "volume": 1252312,
+          "turnover_rate_pct": 0.15,
+          "turnover_billion": 0.266,
+          "revenue_yoy_pct": 49.59,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 49.59%；漲跌 1.43%；週轉率 0.15%"
+        },
+        {
+          "symbol": "3023",
+          "name": "信邦",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 284.5,
+          "change_pct": -0.35,
+          "volume": 1663031,
+          "turnover_rate_pct": 0.69,
+          "turnover_billion": 4.731,
+          "revenue_yoy_pct": 32.0,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 37.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 32.00%；漲跌 -0.35%；週轉率 0.69%"
+        },
+        {
+          "symbol": "7769",
+          "name": "鴻勁",
+          "market": "上市",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 3375.0,
+          "change_pct": -5.99,
+          "volume": 991736,
+          "turnover_rate_pct": 0.55,
+          "turnover_billion": 33.471,
+          "revenue_yoy_pct": 78.8,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 36.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 78.80%；漲跌 -5.99%；週轉率 0.55%"
+        },
+        {
+          "symbol": "6683",
+          "name": "雍智科技",
+          "market": "上櫃",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 814.0,
+          "change_pct": -6.33,
+          "volume": 753054,
+          "turnover_rate_pct": null,
+          "turnover_billion": 6.13,
+          "revenue_yoy_pct": 31.21,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 36.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 31.21%；漲跌 -6.33%"
+        },
+        {
+          "symbol": "7869",
+          "name": "宏于電機",
+          "market": "上櫃",
+          "industry": "電機機械",
+          "theme": "公司重大訊息",
+          "trade_price": 170.0,
+          "change_pct": -0.58,
+          "volume": 43089,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.073,
+          "revenue_yoy_pct": null,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 36.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；漲跌 -0.58%"
+        },
+        {
+          "symbol": "8927",
+          "name": "北基",
+          "market": "上櫃",
+          "industry": "油電燃氣業",
+          "theme": "公司重大訊息",
+          "trade_price": 13.55,
+          "change_pct": 2.65,
+          "volume": 109763,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.015,
+          "revenue_yoy_pct": -23.62,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 36.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -23.62%；漲跌 2.65%"
+        },
+        {
+          "symbol": "1304",
+          "name": "台聚",
+          "market": "上市",
+          "industry": "塑膠工業",
+          "theme": "公司重大訊息",
+          "trade_price": 10.45,
+          "change_pct": -0.95,
+          "volume": 1029622,
+          "turnover_rate_pct": 0.09,
+          "turnover_billion": 0.108,
+          "revenue_yoy_pct": 29.88,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 36.3,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 29.88%；漲跌 -0.95%；週轉率 0.09%"
+        },
+        {
+          "symbol": "3489",
+          "name": "森寶",
+          "market": "上櫃",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 22.5,
+          "change_pct": 0.0,
+          "volume": 22000,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.005,
+          "revenue_yoy_pct": 0.81,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 36.3,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 0.81%；漲跌 0.00%"
+        },
+        {
+          "symbol": "2543",
+          "name": "皇昌",
+          "market": "上市",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 25.5,
+          "change_pct": 0.0,
+          "volume": 772128,
+          "turnover_rate_pct": 0.15,
+          "turnover_billion": 0.197,
+          "revenue_yoy_pct": 33.25,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 36.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 33.25%；漲跌 0.00%；週轉率 0.15%"
+        },
+        {
+          "symbol": "2415",
+          "name": "錩新",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 22.0,
+          "change_pct": -0.45,
+          "volume": 88030,
+          "turnover_rate_pct": 0.09,
+          "turnover_billion": 0.019,
+          "revenue_yoy_pct": 17.16,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 35.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 17.16%；漲跌 -0.45%；週轉率 0.09%"
+        },
+        {
+          "symbol": "8436",
+          "name": "大江",
+          "market": "上櫃",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 91.6,
+          "change_pct": 1.22,
+          "volume": 304614,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.279,
+          "revenue_yoy_pct": -19.39,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 35.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -19.39%；漲跌 1.22%"
+        },
+        {
+          "symbol": "6474",
+          "name": "華豫寧",
+          "market": "上櫃",
+          "industry": "電子通路業",
+          "theme": "公司重大訊息",
+          "trade_price": 33.05,
+          "change_pct": -0.15,
+          "volume": 21134,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.007,
+          "revenue_yoy_pct": 0.16,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 35.3,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 0.16%；漲跌 -0.15%"
+        },
+        {
+          "symbol": "3632",
+          "name": "研勤",
+          "market": "上櫃",
+          "industry": "通信網路業",
+          "theme": "公司重大訊息",
+          "trade_price": null,
+          "change_pct": null,
+          "volume": 1783,
+          "turnover_rate_pct": null,
+          "turnover_billion": null,
+          "revenue_yoy_pct": 12.94,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 35.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 12.94%"
+        },
+        {
+          "symbol": "7757",
+          "name": "金色三麥",
+          "market": "上櫃",
+          "industry": "觀光餐旅",
+          "theme": "公司重大訊息",
+          "trade_price": 77.9,
+          "change_pct": 0.13,
+          "volume": 4827,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.004,
+          "revenue_yoy_pct": -9.54,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 35.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -9.54%；漲跌 0.13%"
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 217.0,
+          "change_pct": -7.86,
+          "volume": 13732124,
+          "turnover_rate_pct": 1.11,
+          "turnover_billion": 29.799,
+          "revenue_yoy_pct": 24.74,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 35.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 24.74%；漲跌 -7.86%；週轉率 1.11%"
+        },
+        {
+          "symbol": "4976",
+          "name": "佳凌",
+          "market": "上市",
+          "industry": "光電業",
+          "theme": "公司重大訊息",
+          "trade_price": 28.8,
+          "change_pct": -2.04,
+          "volume": 773926,
+          "turnover_rate_pct": 0.55,
+          "turnover_billion": 0.223,
+          "revenue_yoy_pct": 26.44,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 35.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 26.44%；漲跌 -2.04%；週轉率 0.55%"
+        },
+        {
+          "symbol": "5481",
+          "name": "新華",
+          "market": "上櫃",
+          "industry": "其他業",
+          "theme": "公司重大訊息",
+          "trade_price": 18.85,
+          "change_pct": -2.33,
+          "volume": 36476,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.007,
+          "revenue_yoy_pct": -1.58,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -1.58%；漲跌 -2.33%"
+        },
+        {
+          "symbol": "2838",
+          "name": "聯邦銀",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 52.0,
+          "change_pct": 0.0,
+          "volume": 27031,
+          "turnover_rate_pct": 0.0,
+          "turnover_billion": 0.014,
+          "revenue_yoy_pct": -2.05,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -2.05%；漲跌 0.00%；週轉率 0.00%"
+        },
+        {
+          "symbol": "2885",
+          "name": "元大金",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 63.7,
+          "change_pct": -3.48,
+          "volume": 25307558,
+          "turnover_rate_pct": 0.18,
+          "turnover_billion": 16.121,
+          "revenue_yoy_pct": 3.03,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 3.03%；漲跌 -3.48%；週轉率 0.18%"
+        },
+        {
+          "symbol": "6278",
+          "name": "台表科",
+          "market": "上市",
+          "industry": "光電業",
+          "theme": "公司重大訊息",
+          "trade_price": 190.5,
+          "change_pct": -6.16,
+          "volume": 5952803,
+          "turnover_rate_pct": 2.04,
+          "turnover_billion": 11.34,
+          "revenue_yoy_pct": 25.16,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 25.16%；漲跌 -6.16%；週轉率 2.04%"
+        },
+        {
+          "symbol": "6936",
+          "name": "永鴻生技",
+          "market": "上市",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 32.0,
+          "change_pct": 0.0,
+          "volume": 7000,
+          "turnover_rate_pct": 0.01,
+          "turnover_billion": 0.002,
+          "revenue_yoy_pct": 13.82,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 13.82%；漲跌 0.00%；週轉率 0.01%"
+        },
+        {
+          "symbol": "2481",
+          "name": "強茂",
+          "market": "上市",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 102.5,
+          "change_pct": -4.65,
+          "volume": 5095088,
+          "turnover_rate_pct": 1.33,
+          "turnover_billion": 5.222,
+          "revenue_yoy_pct": 33.23,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 33.23%；漲跌 -4.65%；週轉率 1.33%"
+        },
+        {
+          "symbol": "6414",
+          "name": "樺漢",
+          "market": "上市",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 320.5,
+          "change_pct": -1.84,
+          "volume": 403699,
+          "turnover_rate_pct": 0.26,
+          "turnover_billion": 1.294,
+          "revenue_yoy_pct": 39.3,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 39.30%；漲跌 -1.84%；週轉率 0.26%"
+        },
+        {
+          "symbol": "1786",
+          "name": "科妍",
+          "market": "上市",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 41.0,
+          "change_pct": -1.09,
+          "volume": 188559,
+          "turnover_rate_pct": 0.25,
+          "turnover_billion": 0.077,
+          "revenue_yoy_pct": 1.62,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 1.62%；漲跌 -1.09%；週轉率 0.25%"
+        },
+        {
+          "symbol": "6712",
+          "name": "長聖",
+          "market": "上櫃",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 138.5,
+          "change_pct": -4.15,
+          "volume": 225705,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.313,
+          "revenue_yoy_pct": 0.85,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 34.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 0.85%；漲跌 -4.15%"
+        },
+        {
+          "symbol": "5880",
+          "name": "合庫金",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 26.25,
+          "change_pct": -0.94,
+          "volume": 9976373,
+          "turnover_rate_pct": 0.06,
+          "turnover_billion": 2.619,
+          "revenue_yoy_pct": 1.09,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 33.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 1.09%；漲跌 -0.94%；週轉率 0.06%"
+        },
+        {
+          "symbol": "2923",
+          "name": "鼎固-KY",
+          "market": "上市",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 32.9,
+          "change_pct": -7.19,
+          "volume": 53735,
+          "turnover_rate_pct": 0.0,
+          "turnover_billion": 0.018,
+          "revenue_yoy_pct": 80.13,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 33.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 80.13%；漲跌 -7.19%；週轉率 0.00%"
+        },
+        {
+          "symbol": "6269",
+          "name": "台郡",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 63.8,
+          "change_pct": -4.35,
+          "volume": 6912418,
+          "turnover_rate_pct": 2.13,
+          "turnover_billion": 4.41,
+          "revenue_yoy_pct": 4.48,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 33.3,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 4.48%；漲跌 -4.35%；週轉率 2.13%"
+        },
+        {
+          "symbol": "3339",
+          "name": "泰谷",
+          "market": "上櫃",
+          "industry": "光電業",
+          "theme": "公司重大訊息",
+          "trade_price": 27.35,
+          "change_pct": -4.04,
+          "volume": 383703,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.105,
+          "revenue_yoy_pct": -3.03,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 33.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -3.03%；漲跌 -4.04%"
+        },
+        {
+          "symbol": "3705",
+          "name": "永信",
+          "market": "上市",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 56.5,
+          "change_pct": 0.0,
+          "volume": 111911,
+          "turnover_rate_pct": 0.04,
+          "turnover_billion": 0.063,
+          "revenue_yoy_pct": 4.43,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 33.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 4.43%；漲跌 0.00%；週轉率 0.04%"
+        },
+        {
+          "symbol": "4568",
+          "name": "科際精密",
+          "market": "上櫃",
+          "industry": "電機機械",
+          "theme": "公司重大訊息",
+          "trade_price": 45.95,
+          "change_pct": -0.76,
+          "volume": 26112,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.012,
+          "revenue_yoy_pct": -14.17,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 32.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -14.17%；漲跌 -0.76%"
+        },
+        {
+          "symbol": "8476",
+          "name": "台境*",
+          "market": "上市",
+          "industry": "綠能環保",
+          "theme": "公司重大訊息",
+          "trade_price": 17.95,
+          "change_pct": -0.28,
+          "volume": 79111,
+          "turnover_rate_pct": 0.05,
+          "turnover_billion": 0.014,
+          "revenue_yoy_pct": -64.94,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 32.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -64.94%；漲跌 -0.28%；週轉率 0.05%"
+        },
+        {
+          "symbol": "1309",
+          "name": "台達化",
+          "market": "上市",
+          "industry": "塑膠工業",
+          "theme": "公司重大訊息",
+          "trade_price": 10.2,
+          "change_pct": -2.39,
+          "volume": 418835,
+          "turnover_rate_pct": 0.11,
+          "turnover_billion": 0.043,
+          "revenue_yoy_pct": 21.91,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 32.2,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 21.91%；漲跌 -2.39%；週轉率 0.11%"
+        },
+        {
+          "symbol": "2886",
+          "name": "兆豐金",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 47.45,
+          "change_pct": -1.15,
+          "volume": 15169500,
+          "turnover_rate_pct": 0.1,
+          "turnover_billion": 7.198,
+          "revenue_yoy_pct": -9.56,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 32.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -9.56%；漲跌 -1.15%；週轉率 0.10%"
+        },
+        {
+          "symbol": "2342",
+          "name": "茂矽",
+          "market": "上市",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 31.55,
+          "change_pct": -2.92,
+          "volume": 637677,
+          "turnover_rate_pct": 0.41,
+          "turnover_billion": 0.201,
+          "revenue_yoy_pct": 13.45,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 32.0,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 13.45%；漲跌 -2.92%；週轉率 0.41%"
+        },
+        {
+          "symbol": "6908",
+          "name": "宏碁遊戲-創",
+          "market": "上市",
+          "industry": "電子通路業",
+          "theme": "公司重大訊息",
+          "trade_price": 30.0,
+          "change_pct": -0.5,
+          "volume": 134008,
+          "turnover_rate_pct": 0.36,
+          "turnover_billion": 0.04,
+          "revenue_yoy_pct": -2.95,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 31.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -2.95%；漲跌 -0.50%；週轉率 0.36%"
+        },
+        {
+          "symbol": "7642",
+          "name": "昶瑞機電",
+          "market": "上櫃",
+          "industry": "電機機械",
+          "theme": "公司重大訊息",
+          "trade_price": null,
+          "change_pct": null,
+          "volume": 4,
+          "turnover_rate_pct": null,
+          "turnover_billion": null,
+          "revenue_yoy_pct": -6.71,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 31.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -6.71%"
+        },
+        {
+          "symbol": "2614",
+          "name": "東森",
+          "market": "上市",
+          "industry": "其他業",
+          "theme": "公司重大訊息",
+          "trade_price": 11.4,
+          "change_pct": 0.44,
+          "volume": 768729,
+          "turnover_rate_pct": 0.22,
+          "turnover_billion": 0.088,
+          "revenue_yoy_pct": -4.12,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 31.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -4.12%；漲跌 0.44%；週轉率 0.22%"
+        },
+        {
+          "symbol": "3515",
+          "name": "華擎",
+          "market": "上市",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 179.0,
+          "change_pct": -0.28,
+          "volume": 224378,
+          "turnover_rate_pct": 0.18,
+          "turnover_billion": 0.402,
+          "revenue_yoy_pct": 23.16,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 31.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 23.16%；漲跌 -0.28%；週轉率 0.18%"
+        },
+        {
+          "symbol": "1216",
+          "name": "統一",
+          "market": "上市",
+          "industry": "食品工業",
+          "theme": "公司重大訊息",
+          "trade_price": 75.7,
+          "change_pct": -1.3,
+          "volume": 4232175,
+          "turnover_rate_pct": 0.07,
+          "turnover_billion": 3.204,
+          "revenue_yoy_pct": 5.3,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 31.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 5.30%；漲跌 -1.30%；週轉率 0.07%"
+        },
+        {
+          "symbol": "6846",
+          "name": "綠茵",
+          "market": "上櫃",
+          "industry": "食品工業",
+          "theme": "公司重大訊息",
+          "trade_price": 43.5,
+          "change_pct": 0.23,
+          "volume": 4040,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.002,
+          "revenue_yoy_pct": -31.14,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 30.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -31.14%；漲跌 0.23%"
+        },
+        {
+          "symbol": "2459",
+          "name": "敦吉",
+          "market": "上市",
+          "industry": "其他電子業",
+          "theme": "公司重大訊息",
+          "trade_price": 54.4,
+          "change_pct": 0.0,
+          "volume": 71540,
+          "turnover_rate_pct": 0.07,
+          "turnover_billion": 0.039,
+          "revenue_yoy_pct": 10.11,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 30.6,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 10.11%；漲跌 0.00%；週轉率 0.07%"
+        },
+        {
+          "symbol": "4994",
+          "name": "傳奇",
+          "market": "上市",
+          "industry": "資訊服務業",
+          "theme": "公司重大訊息",
+          "trade_price": 79.6,
+          "change_pct": 1.02,
+          "volume": 9018,
+          "turnover_rate_pct": 0.01,
+          "turnover_billion": 0.007,
+          "revenue_yoy_pct": -13.39,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 30.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -13.39%；漲跌 1.02%；週轉率 0.01%"
+        },
+        {
+          "symbol": "2516",
+          "name": "新建",
+          "market": "上市",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 15.35,
+          "change_pct": 0.99,
+          "volume": 134214,
+          "turnover_rate_pct": 0.06,
+          "turnover_billion": 0.021,
+          "revenue_yoy_pct": -28.21,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 30.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -28.21%；漲跌 0.99%；週轉率 0.06%"
+        },
+        {
+          "symbol": "4930",
+          "name": "燦星網",
+          "market": "上市",
+          "industry": "電器電纜",
+          "theme": "公司重大訊息",
+          "trade_price": 12.9,
+          "change_pct": -1.53,
+          "volume": 82373,
+          "turnover_rate_pct": 0.1,
+          "turnover_billion": 0.011,
+          "revenue_yoy_pct": 9.61,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 30.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 9.61%；漲跌 -1.53%；週轉率 0.10%"
+        },
+        {
+          "symbol": "9955",
+          "name": "佳龍",
+          "market": "上市",
+          "industry": "綠能環保",
+          "theme": "公司重大訊息",
+          "trade_price": 18.45,
+          "change_pct": 1.1,
+          "volume": 228994,
+          "turnover_rate_pct": 0.19,
+          "turnover_billion": 0.042,
+          "revenue_yoy_pct": 2.49,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 29.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 2.49%；漲跌 1.10%；週轉率 0.19%"
+        },
+        {
+          "symbol": "6217",
+          "name": "中探針",
+          "market": "上櫃",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 105.5,
+          "change_pct": -5.8,
+          "volume": 4397563,
+          "turnover_rate_pct": null,
+          "turnover_billion": 4.639,
+          "revenue_yoy_pct": -11.03,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 29.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -11.03%；漲跌 -5.80%"
+        },
+        {
+          "symbol": "6949",
+          "name": "沛爾*-創",
+          "market": "上市",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 39.7,
+          "change_pct": -6.37,
+          "volume": 4351621,
+          "turnover_rate_pct": 0.33,
+          "turnover_billion": 1.728,
+          "revenue_yoy_pct": 3.25,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 29.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 3.25%；漲跌 -6.37%；週轉率 0.33%"
+        },
+        {
+          "symbol": "1817",
+          "name": "凱撒衛",
+          "market": "上市",
+          "industry": "玻璃陶瓷",
+          "theme": "公司重大訊息",
+          "trade_price": 39.8,
+          "change_pct": -0.87,
+          "volume": 135563,
+          "turnover_rate_pct": 0.19,
+          "turnover_billion": 0.054,
+          "revenue_yoy_pct": 0.38,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 29.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 0.38%；漲跌 -0.87%；週轉率 0.19%"
+        },
+        {
+          "symbol": "3230",
+          "name": "錦明",
+          "market": "上櫃",
+          "industry": "光電業",
+          "theme": "公司重大訊息",
+          "trade_price": 18.95,
+          "change_pct": -1.04,
+          "volume": 103542,
+          "turnover_rate_pct": null,
+          "turnover_billion": 0.02,
+          "revenue_yoy_pct": -39.26,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 29.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -39.26%；漲跌 -1.04%"
+        },
+        {
+          "symbol": "3717",
+          "name": "聯嘉投控",
+          "market": "上市",
+          "industry": "汽車工業",
+          "theme": "公司重大訊息",
+          "trade_price": 19.8,
+          "change_pct": -3.88,
+          "volume": 1520620,
+          "turnover_rate_pct": 0.72,
+          "turnover_billion": 0.301,
+          "revenue_yoy_pct": 3.97,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 29.5,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 3.97%；漲跌 -3.88%；週轉率 0.72%"
+        },
+        {
+          "symbol": "5284",
+          "name": "jpp-KY",
+          "market": "上市",
+          "industry": "其他業",
+          "theme": "公司重大訊息",
+          "trade_price": 200.0,
+          "change_pct": -3.38,
+          "volume": 435984,
+          "turnover_rate_pct": 0.79,
+          "turnover_billion": 0.872,
+          "revenue_yoy_pct": 0.46,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 29.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 0.46%；漲跌 -3.38%；週轉率 0.79%"
+        },
+        {
+          "symbol": "1315",
+          "name": "達新",
+          "market": "上市",
+          "industry": "塑膠工業",
+          "theme": "公司重大訊息",
+          "trade_price": 67.6,
+          "change_pct": 0.15,
+          "volume": 47492,
+          "turnover_rate_pct": 0.05,
+          "turnover_billion": 0.032,
+          "revenue_yoy_pct": -0.96,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 28.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -0.96%；漲跌 0.15%；週轉率 0.05%"
+        },
+        {
+          "symbol": "2439",
+          "name": "美律",
+          "market": "上市",
+          "industry": "通信網路業",
+          "theme": "公司重大訊息",
+          "trade_price": 60.3,
+          "change_pct": -2.43,
+          "volume": 1660821,
+          "turnover_rate_pct": 0.67,
+          "turnover_billion": 1.001,
+          "revenue_yoy_pct": -6.58,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 28.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -6.58%；漲跌 -2.43%；週轉率 0.67%"
+        },
+        {
+          "symbol": "1339",
+          "name": "昭輝",
+          "market": "上市",
+          "industry": "汽車工業",
+          "theme": "公司重大訊息",
+          "trade_price": 36.8,
+          "change_pct": -0.81,
+          "volume": 37141,
+          "turnover_rate_pct": 0.05,
+          "turnover_billion": 0.014,
+          "revenue_yoy_pct": -2.02,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 27.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -2.02%；漲跌 -0.81%；週轉率 0.05%"
+        },
+        {
+          "symbol": "1471",
+          "name": "首利",
+          "market": "上市",
+          "industry": "電子零組件業",
+          "theme": "公司重大訊息",
+          "trade_price": 7.67,
+          "change_pct": -0.9,
+          "volume": 107077,
+          "turnover_rate_pct": 0.07,
+          "turnover_billion": 0.008,
+          "revenue_yoy_pct": -30.34,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 27.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -30.34%；漲跌 -0.90%；週轉率 0.07%"
+        },
+        {
+          "symbol": "2887",
+          "name": "台新新光金",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 21.5,
+          "change_pct": 0.0,
+          "volume": 11350,
+          "turnover_rate_pct": 0.0,
+          "turnover_billion": 0.002,
+          "revenue_yoy_pct": -56.12,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 27.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -56.12%；漲跌 0.00%；週轉率 0.00%"
+        },
+        {
+          "symbol": "6657",
+          "name": "華安",
+          "market": "上市",
+          "industry": "生技醫療業",
+          "theme": "公司重大訊息",
+          "trade_price": 32.25,
+          "change_pct": 1.42,
+          "volume": 67696,
+          "turnover_rate_pct": 0.08,
+          "turnover_billion": 0.022,
+          "revenue_yoy_pct": -66.11,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 26.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -66.11%；漲跌 1.42%；週轉率 0.08%"
+        },
+        {
+          "symbol": "5864",
+          "name": "致和證",
+          "market": "上櫃",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 22.4,
+          "change_pct": -8.38,
+          "volume": 7783370,
+          "turnover_rate_pct": null,
+          "turnover_billion": 1.743,
+          "revenue_yoy_pct": -358.24,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 26.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -358.24%；漲跌 -8.38%"
+        },
+        {
+          "symbol": "2374",
+          "name": "佳能",
+          "market": "上市",
+          "industry": "光電業",
+          "theme": "公司重大訊息",
+          "trade_price": 47.05,
+          "change_pct": -2.99,
+          "volume": 1356213,
+          "turnover_rate_pct": 0.4,
+          "turnover_billion": 0.638,
+          "revenue_yoy_pct": -13.45,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 25.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -13.45%；漲跌 -2.99%；週轉率 0.40%"
+        },
+        {
+          "symbol": "2528",
+          "name": "皇普",
+          "market": "上市",
+          "industry": "建材營造業",
+          "theme": "公司重大訊息",
+          "trade_price": 16.85,
+          "change_pct": -1.46,
+          "volume": 119276,
+          "turnover_rate_pct": 0.02,
+          "turnover_billion": 0.02,
+          "revenue_yoy_pct": -89.79,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 24.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -89.79%；漲跌 -1.46%；週轉率 0.02%"
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 60.5,
+          "change_pct": 0.0,
+          "volume": 11596,
+          "turnover_rate_pct": 0.0,
+          "turnover_billion": 0.007,
+          "revenue_yoy_pct": -35.41,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 24.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -35.41%；漲跌 0.00%；週轉率 0.00%"
+        },
+        {
+          "symbol": "3149",
+          "name": "正達",
+          "market": "上市",
+          "industry": "光電業",
+          "theme": "公司重大訊息",
+          "trade_price": 65.0,
+          "change_pct": -4.41,
+          "volume": 3731587,
+          "turnover_rate_pct": 1.3,
+          "turnover_billion": 2.426,
+          "revenue_yoy_pct": -31.76,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 23.8,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -31.76%；漲跌 -4.41%；週轉率 1.30%"
+        },
+        {
+          "symbol": "2855",
+          "name": "統一證",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 49.8,
+          "change_pct": -1.78,
+          "volume": 2921408,
+          "turnover_rate_pct": 0.18,
+          "turnover_billion": 1.455,
+          "revenue_yoy_pct": -33.33,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 23.7,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -33.33%；漲跌 -1.78%；週轉率 0.18%"
+        },
+        {
+          "symbol": "2881",
+          "name": "富邦金",
+          "market": "上市",
+          "industry": "金融保險業",
+          "theme": "公司重大訊息",
+          "trade_price": 50.8,
+          "change_pct": -0.39,
+          "volume": 23728,
+          "turnover_rate_pct": 0.0,
+          "turnover_billion": 0.012,
+          "revenue_yoy_pct": -83.38,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 23.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -83.38%；漲跌 -0.39%；週轉率 0.00%"
+        },
+        {
+          "symbol": "6581",
+          "name": "鋼聯",
+          "market": "上市",
+          "industry": "綠能環保",
+          "theme": "公司重大訊息",
+          "trade_price": 108.0,
+          "change_pct": -0.46,
+          "volume": 6041,
+          "turnover_rate_pct": 0.01,
+          "turnover_billion": 0.007,
+          "revenue_yoy_pct": -60.59,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 23.4,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -60.59%；漲跌 -0.46%；週轉率 0.01%"
+        },
+        {
+          "symbol": "5269",
+          "name": "祥碩",
+          "market": "上市",
+          "industry": "半導體業",
+          "theme": "公司重大訊息",
+          "trade_price": 1160.0,
+          "change_pct": -2.11,
+          "volume": 398846,
+          "turnover_rate_pct": 0.54,
+          "turnover_billion": 4.627,
+          "revenue_yoy_pct": -52.08,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 23.1,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -52.08%；漲跌 -2.11%；週轉率 0.54%"
+        },
+        {
+          "symbol": "5215",
+          "name": "科嘉-KY",
+          "market": "上市",
+          "industry": "電腦及週邊設備業",
+          "theme": "公司重大訊息",
+          "trade_price": 30.55,
+          "change_pct": -1.29,
+          "volume": 25198,
+          "turnover_rate_pct": 0.04,
+          "turnover_billion": 0.008,
+          "revenue_yoy_pct": -28.47,
+          "eps": null,
+          "gross_margin_pct": null,
+          "total_score": 22.9,
+          "source_types": [
+            "news"
+          ],
+          "source_labels": [
+            "新聞事件"
+          ],
+          "roles": [
+            "beneficiary"
+          ],
+          "reason": "新聞事件帶動；營收年增 -28.47%；漲跌 -1.29%；週轉率 0.04%"
+        }
+      ],
+      "theme_score": 18.9,
+      "leader_stocks": [
+        {
+          "symbol": "3701",
+          "name": "大眾控"
+        },
+        {
+          "symbol": "6576",
+          "name": "逸達"
+        },
+        {
+          "symbol": "8446",
+          "name": "華研"
+        },
+        {
+          "symbol": "6462",
+          "name": "神盾"
+        },
+        {
+          "symbol": "4919",
+          "name": "新唐"
+        }
+      ],
+      "low_base_stocks": [
+        {
+          "symbol": "6725",
+          "name": "矽科宏晟"
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創"
+        },
+        {
+          "symbol": "3693",
+          "name": "營邦"
+        },
+        {
+          "symbol": "2367",
+          "name": "燿華"
+        },
+        {
+          "symbol": "6928",
+          "name": "攸泰科技"
         }
       ],
       "rank": 13
@@ -61155,9 +61155,9 @@
       "rank": 35
     }
   ],
-  "run_id": "47395708692",
-  "generated_at": "2026-12-05T02:20:25+08:00",
+  "run_id": "47532132152",
+  "generated_at": "2026-12-05T22:45:15+08:00",
   "latest_trade_date": "2026-12-04",
-  "data_version": "20261204-0220",
+  "data_version": "20261204-2245",
   "source_pipeline": "update_all_site_data"
 }
