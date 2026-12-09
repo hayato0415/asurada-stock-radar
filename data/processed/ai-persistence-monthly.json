@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "ok": true,
-  "latestTradeDate": "2026-12-08",
-  "latest_trade_date": "2026-12-08",
-  "generatedAt": "2026-12-09T01:18:45+08:00",
-  "generated_at": "2026-12-09T01:23:08+08:00",
+  "latestTradeDate": "2026-12-09",
+  "latest_trade_date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:37:21+08:00",
+  "generated_at": "2026-12-09T16:40:36+08:00",
   "scoreVersion": "official-multifactor-v1",
   "scoreSource": "docs/data/processed/factor-scores.json",
   "weights": {
@@ -22,11 +22,10 @@
     "score_weakening_consecutive_days": 3,
     "single_day_breakout_appearances_5d": 1
   },
-  "historyTradingDays": 91,
+  "historyTradingDays": 92,
   "windowSize": 20,
   "availableTradingDays": 20,
   "tradingDates": [
-    "2026-11-11",
     "2026-11-12",
     "2026-11-13",
     "2026-11-16",
@@ -45,7 +44,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "itemsCount": 100,
   "items": [
@@ -62,14 +62,14 @@
       "bestRank20d": 1,
       "latestRank": 1,
       "previousRank": 1,
-      "rankChange": 0,
-      "consecutiveDays": 2,
+      "rankChange": null,
+      "consecutiveDays": 0,
       "averageScore20d": 91.89,
       "latestScore": 94.4,
       "scoreTrend20d": "上升",
       "firstSeenDate": "2026-11-13",
       "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
+      "isCurrent": false,
       "appearanceRate20d": 0.45
     },
     {
@@ -119,29 +119,6 @@
       "appearanceRate20d": 0.3
     },
     {
-      "code": "6148",
-      "name": "驊宏資",
-      "market": "上櫃",
-      "industry": "資訊服務業",
-      "concepts": [
-        "資訊服務業"
-      ],
-      "appearances20d": 5,
-      "averageRank20d": 3.0,
-      "bestRank20d": 1,
-      "latestRank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 87.42,
-      "latestScore": 87.7,
-      "scoreTrend20d": "下降",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-20",
-      "isCurrent": false,
-      "appearanceRate20d": 0.25
-    },
-    {
       "code": "3285",
       "name": "微端",
       "market": "上櫃",
@@ -153,15 +130,15 @@
       "averageRank20d": 5.2,
       "bestRank20d": 1,
       "latestRank": 3,
-      "previousRank": null,
+      "previousRank": 3,
       "rankChange": null,
-      "consecutiveDays": 1,
+      "consecutiveDays": 0,
       "averageScore20d": 87.64,
       "latestScore": 88.4,
       "scoreTrend20d": "下降",
       "firstSeenDate": "2026-11-16",
       "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
+      "isCurrent": false,
       "appearanceRate20d": 0.25
     },
     {
@@ -222,7 +199,7 @@
       "averageRank20d": 5.6,
       "bestRank20d": 2,
       "latestRank": 7,
-      "previousRank": 7,
+      "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
       "averageScore20d": 88.12,
@@ -326,6 +303,29 @@
       "appearanceRate20d": 0.2
     },
     {
+      "code": "6148",
+      "name": "驊宏資",
+      "market": "上櫃",
+      "industry": "資訊服務業",
+      "concepts": [
+        "資訊服務業"
+      ],
+      "appearances20d": 4,
+      "averageRank20d": 3.5,
+      "bestRank20d": 1,
+      "latestRank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 0,
+      "averageScore20d": 86.62,
+      "latestScore": 87.7,
+      "scoreTrend20d": "下降",
+      "firstSeenDate": "2026-11-13",
+      "lastSeenDate": "2026-11-20",
+      "isCurrent": false,
+      "appearanceRate20d": 0.2
+    },
+    {
       "code": "6782",
       "name": "視陽",
       "market": "上市",
@@ -346,6 +346,29 @@
       "firstSeenDate": "2026-11-19",
       "lastSeenDate": "2026-11-26",
       "isCurrent": false,
+      "appearanceRate20d": 0.2
+    },
+    {
+      "code": "5490",
+      "name": "同亨",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業",
+      "concepts": [
+        "電腦及週邊設備業"
+      ],
+      "appearances20d": 4,
+      "averageRank20d": 6.25,
+      "bestRank20d": 3,
+      "latestRank": 3,
+      "previousRank": 10,
+      "rankChange": 7,
+      "consecutiveDays": 4,
+      "averageScore20d": 86.53,
+      "latestScore": 87.3,
+      "scoreTrend20d": "上升",
+      "firstSeenDate": "2026-12-04",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
       "appearanceRate20d": 0.2
     },
     {
@@ -372,6 +395,29 @@
       "appearanceRate20d": 0.15
     },
     {
+      "code": "6590",
+      "name": "普鴻",
+      "market": "上櫃",
+      "industry": "資訊服務業",
+      "concepts": [
+        "資訊服務業"
+      ],
+      "appearances20d": 3,
+      "averageRank20d": 3.67,
+      "bestRank20d": 1,
+      "latestRank": 1,
+      "previousRank": 5,
+      "rankChange": 4,
+      "consecutiveDays": 2,
+      "averageScore20d": 86.53,
+      "latestScore": 88.0,
+      "scoreTrend20d": "上升",
+      "firstSeenDate": "2026-11-25",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
+      "appearanceRate20d": 0.15
+    },
+    {
       "code": "6416",
       "name": "瑞祺電通",
       "market": "上市",
@@ -392,6 +438,29 @@
       "firstSeenDate": "2026-11-18",
       "lastSeenDate": "2026-12-04",
       "isCurrent": false,
+      "appearanceRate20d": 0.15
+    },
+    {
+      "code": "6245",
+      "name": "立端",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "concepts": [
+        "通信網路業"
+      ],
+      "appearances20d": 3,
+      "averageRank20d": 3.67,
+      "bestRank20d": 2,
+      "latestRank": 7,
+      "previousRank": 2,
+      "rankChange": -5,
+      "consecutiveDays": 3,
+      "averageScore20d": 88.13,
+      "latestScore": 85.8,
+      "scoreTrend20d": "下降",
+      "firstSeenDate": "2026-12-07",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
       "appearanceRate20d": 0.15
     },
     {
@@ -418,6 +487,29 @@
       "appearanceRate20d": 0.15
     },
     {
+      "code": "7765",
+      "name": "中華資安",
+      "market": "上市",
+      "industry": "數位雲端",
+      "concepts": [
+        "數位雲端"
+      ],
+      "appearances20d": 3,
+      "averageRank20d": 4.67,
+      "bestRank20d": 2,
+      "latestRank": 9,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 1,
+      "averageScore20d": 85.7,
+      "latestScore": 85.0,
+      "scoreTrend20d": "下降",
+      "firstSeenDate": "2026-11-20",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
+      "appearanceRate20d": 0.15
+    },
+    {
       "code": "6150",
       "name": "撼訊",
       "market": "上櫃",
@@ -429,15 +521,15 @@
       "averageRank20d": 5.67,
       "bestRank20d": 4,
       "latestRank": 4,
-      "previousRank": null,
+      "previousRank": 4,
       "rankChange": null,
-      "consecutiveDays": 1,
+      "consecutiveDays": 0,
       "averageScore20d": 86.47,
       "latestScore": 87.9,
       "scoreTrend20d": "上升",
       "firstSeenDate": "2026-11-17",
       "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
+      "isCurrent": false,
       "appearanceRate20d": 0.15
     },
     {
@@ -533,29 +625,6 @@
       "appearanceRate20d": 0.15
     },
     {
-      "code": "5490",
-      "name": "同亨",
-      "market": "上櫃",
-      "industry": "電腦及週邊設備業",
-      "concepts": [
-        "電腦及週邊設備業"
-      ],
-      "appearances20d": 3,
-      "averageRank20d": 7.33,
-      "bestRank20d": 4,
-      "latestRank": 10,
-      "previousRank": 4,
-      "rankChange": -6,
-      "consecutiveDays": 3,
-      "averageScore20d": 86.27,
-      "latestScore": 85.3,
-      "scoreTrend20d": "下降",
-      "firstSeenDate": "2026-12-04",
-      "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
-      "appearanceRate20d": 0.15
-    },
-    {
       "code": "1808",
       "name": "潤隆",
       "market": "上市",
@@ -579,29 +648,6 @@
       "appearanceRate20d": 0.15
     },
     {
-      "code": "6245",
-      "name": "立端",
-      "market": "上櫃",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "appearances20d": 2,
-      "averageRank20d": 2.0,
-      "bestRank20d": 2,
-      "latestRank": 2,
-      "previousRank": 2,
-      "rankChange": 0,
-      "consecutiveDays": 2,
-      "averageScore20d": 89.3,
-      "latestScore": 89.3,
-      "scoreTrend20d": "持平",
-      "firstSeenDate": "2026-12-07",
-      "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
-      "appearanceRate20d": 0.1
-    },
-    {
       "code": "2618",
       "name": "長榮航",
       "market": "上市",
@@ -621,75 +667,6 @@
       "scoreTrend20d": "下降",
       "firstSeenDate": "2026-11-24",
       "lastSeenDate": "2026-11-30",
-      "isCurrent": false,
-      "appearanceRate20d": 0.1
-    },
-    {
-      "code": "7765",
-      "name": "中華資安",
-      "market": "上市",
-      "industry": "數位雲端",
-      "concepts": [
-        "數位雲端"
-      ],
-      "appearances20d": 2,
-      "averageRank20d": 2.5,
-      "bestRank20d": 2,
-      "latestRank": 2,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 86.05,
-      "latestScore": 86.0,
-      "scoreTrend20d": "下降",
-      "firstSeenDate": "2026-11-20",
-      "lastSeenDate": "2026-11-25",
-      "isCurrent": false,
-      "appearanceRate20d": 0.1
-    },
-    {
-      "code": "6697",
-      "name": "東捷資訊",
-      "market": "上櫃",
-      "industry": "資訊服務業",
-      "concepts": [
-        "資訊服務業"
-      ],
-      "appearances20d": 2,
-      "averageRank20d": 4.0,
-      "bestRank20d": 3,
-      "latestRank": 3,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 89.8,
-      "latestScore": 90.0,
-      "scoreTrend20d": "上升",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-12",
-      "isCurrent": false,
-      "appearanceRate20d": 0.1
-    },
-    {
-      "code": "1416",
-      "name": "廣豐",
-      "market": "上市",
-      "industry": "其他業",
-      "concepts": [
-        "其他業"
-      ],
-      "appearances20d": 2,
-      "averageRank20d": 4.0,
-      "bestRank20d": 2,
-      "latestRank": 6,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 89.0,
-      "latestScore": 87.5,
-      "scoreTrend20d": "下降",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-16",
       "isCurrent": false,
       "appearanceRate20d": 0.1
     },
@@ -797,7 +774,7 @@
       "averageRank20d": 5.0,
       "bestRank20d": 3,
       "latestRank": 3,
-      "previousRank": 3,
+      "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
       "averageScore20d": 86.35,
@@ -806,29 +783,6 @@
       "firstSeenDate": "2026-12-02",
       "lastSeenDate": "2026-12-07",
       "isCurrent": false,
-      "appearanceRate20d": 0.1
-    },
-    {
-      "code": "6590",
-      "name": "普鴻",
-      "market": "上櫃",
-      "industry": "資訊服務業",
-      "concepts": [
-        "資訊服務業"
-      ],
-      "appearances20d": 2,
-      "averageRank20d": 5.0,
-      "bestRank20d": 5,
-      "latestRank": 5,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 1,
-      "averageScore20d": 85.8,
-      "latestScore": 86.6,
-      "scoreTrend20d": "上升",
-      "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
       "appearanceRate20d": 0.1
     },
     {
@@ -843,7 +797,7 @@
       "averageRank20d": 5.5,
       "bestRank20d": 5,
       "latestRank": 6,
-      "previousRank": 6,
+      "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
       "averageScore20d": 86.7,
@@ -851,29 +805,6 @@
       "scoreTrend20d": "下降",
       "firstSeenDate": "2026-12-04",
       "lastSeenDate": "2026-12-07",
-      "isCurrent": false,
-      "appearanceRate20d": 0.1
-    },
-    {
-      "code": "3693",
-      "name": "營邦",
-      "market": "上櫃",
-      "industry": "電腦及週邊設備業",
-      "concepts": [
-        "電腦及週邊設備業"
-      ],
-      "appearances20d": 2,
-      "averageRank20d": 6.0,
-      "bestRank20d": 3,
-      "latestRank": 3,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 89.15,
-      "latestScore": 90.2,
-      "scoreTrend20d": "上升",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-13",
       "isCurrent": false,
       "appearanceRate20d": 0.1
     },
@@ -993,6 +924,29 @@
       "appearanceRate20d": 0.1
     },
     {
+      "code": "3051",
+      "name": "力特",
+      "market": "上市",
+      "industry": "光電業",
+      "concepts": [
+        "光電業"
+      ],
+      "appearances20d": 2,
+      "averageRank20d": 7.5,
+      "bestRank20d": 6,
+      "latestRank": 6,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 1,
+      "averageScore20d": 85.55,
+      "latestScore": 86.7,
+      "scoreTrend20d": "上升",
+      "firstSeenDate": "2026-12-07",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
+      "appearanceRate20d": 0.1
+    },
+    {
       "code": "6285",
       "name": "啟碁",
       "market": "上市",
@@ -1108,29 +1062,6 @@
       "appearanceRate20d": 0.1
     },
     {
-      "code": "5202",
-      "name": "力新",
-      "market": "上櫃",
-      "industry": "資訊服務業",
-      "concepts": [
-        "資訊服務業"
-      ],
-      "appearances20d": 2,
-      "averageRank20d": 9.5,
-      "bestRank20d": 9,
-      "latestRank": 9,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 85.3,
-      "latestScore": 82.6,
-      "scoreTrend20d": "下降",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-25",
-      "isCurrent": false,
-      "appearanceRate20d": 0.1
-    },
-    {
       "code": "6425",
       "name": "易發",
       "market": "上櫃",
@@ -1223,6 +1154,29 @@
       "appearanceRate20d": 0.05
     },
     {
+      "code": "4979",
+      "name": "華星光",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "concepts": [
+        "通信網路業"
+      ],
+      "appearances20d": 1,
+      "averageRank20d": 2.0,
+      "bestRank20d": 2,
+      "latestRank": 2,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 1,
+      "averageScore20d": 87.8,
+      "latestScore": 87.8,
+      "scoreTrend20d": "資料不足",
+      "firstSeenDate": "2026-12-09",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
+      "appearanceRate20d": 0.05
+    },
+    {
       "code": "7828",
       "name": "創新服務",
       "market": "上櫃",
@@ -1269,12 +1223,12 @@
       "appearanceRate20d": 0.05
     },
     {
-      "code": "5340",
-      "name": "建榮",
+      "code": "3693",
+      "name": "營邦",
       "market": "上櫃",
-      "industry": "電子零組件業",
+      "industry": "電腦及週邊設備業",
       "concepts": [
-        "電子零組件業"
+        "電腦及週邊設備業"
       ],
       "appearances20d": 1,
       "averageRank20d": 3.0,
@@ -1283,11 +1237,34 @@
       "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
-      "averageScore20d": 89.7,
-      "latestScore": 89.7,
+      "averageScore20d": 90.2,
+      "latestScore": 90.2,
       "scoreTrend20d": "資料不足",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-11",
+      "firstSeenDate": "2026-11-13",
+      "lastSeenDate": "2026-11-13",
+      "isCurrent": false,
+      "appearanceRate20d": 0.05
+    },
+    {
+      "code": "6697",
+      "name": "東捷資訊",
+      "market": "上櫃",
+      "industry": "資訊服務業",
+      "concepts": [
+        "資訊服務業"
+      ],
+      "appearances20d": 1,
+      "averageRank20d": 3.0,
+      "bestRank20d": 3,
+      "latestRank": 3,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 0,
+      "averageScore20d": 90.0,
+      "latestScore": 90.0,
+      "scoreTrend20d": "資料不足",
+      "firstSeenDate": "2026-11-12",
+      "lastSeenDate": "2026-11-12",
       "isCurrent": false,
       "appearanceRate20d": 0.05
     },
@@ -1361,29 +1338,6 @@
       "appearanceRate20d": 0.05
     },
     {
-      "code": "1569",
-      "name": "濱川",
-      "market": "上櫃",
-      "industry": "電腦及週邊設備業",
-      "concepts": [
-        "電腦及週邊設備業"
-      ],
-      "appearances20d": 1,
-      "averageRank20d": 4.0,
-      "bestRank20d": 4,
-      "latestRank": 4,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 89.6,
-      "latestScore": 89.6,
-      "scoreTrend20d": "資料不足",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-11",
-      "isCurrent": false,
-      "appearanceRate20d": 0.05
-    },
-    {
       "code": "2610",
       "name": "華航",
       "market": "上市",
@@ -1404,6 +1358,29 @@
       "firstSeenDate": "2026-11-24",
       "lastSeenDate": "2026-11-24",
       "isCurrent": false,
+      "appearanceRate20d": 0.05
+    },
+    {
+      "code": "7714",
+      "name": "創泓科技",
+      "market": "上櫃",
+      "industry": "數位雲端",
+      "concepts": [
+        "數位雲端"
+      ],
+      "appearances20d": 1,
+      "averageRank20d": 4.0,
+      "bestRank20d": 4,
+      "latestRank": 4,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 1,
+      "averageScore20d": 87.0,
+      "latestScore": 87.0,
+      "scoreTrend20d": "資料不足",
+      "firstSeenDate": "2026-12-09",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
       "appearanceRate20d": 0.05
     },
     {
@@ -1545,6 +1522,29 @@
       "appearanceRate20d": 0.05
     },
     {
+      "code": "1591",
+      "name": "駿吉-KY",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "concepts": [
+        "電機機械"
+      ],
+      "appearances20d": 1,
+      "averageRank20d": 5.0,
+      "bestRank20d": 5,
+      "latestRank": 5,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 1,
+      "averageScore20d": 86.8,
+      "latestScore": 86.8,
+      "scoreTrend20d": "資料不足",
+      "firstSeenDate": "2026-12-09",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
+      "appearanceRate20d": 0.05
+    },
+    {
       "code": "6690",
       "name": "安碁資訊",
       "market": "上櫃",
@@ -1556,7 +1556,7 @@
       "averageRank20d": 5.0,
       "bestRank20d": 5,
       "latestRank": 5,
-      "previousRank": 5,
+      "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
       "averageScore20d": 86.3,
@@ -1614,12 +1614,12 @@
       "appearanceRate20d": 0.05
     },
     {
-      "code": "6234",
-      "name": "高僑",
-      "market": "上櫃",
-      "industry": "光電業",
+      "code": "1416",
+      "name": "廣豐",
+      "market": "上市",
+      "industry": "其他業",
       "concepts": [
-        "光電業"
+        "其他業"
       ],
       "appearances20d": 1,
       "averageRank20d": 6.0,
@@ -1628,11 +1628,11 @@
       "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
-      "averageScore20d": 89.4,
-      "latestScore": 89.4,
+      "averageScore20d": 87.5,
+      "latestScore": 87.5,
       "scoreTrend20d": "資料不足",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-11",
+      "firstSeenDate": "2026-11-16",
+      "lastSeenDate": "2026-11-16",
       "isCurrent": false,
       "appearanceRate20d": 0.05
     },
@@ -1671,15 +1671,15 @@
       "averageRank20d": 6.0,
       "bestRank20d": 6,
       "latestRank": 6,
-      "previousRank": null,
+      "previousRank": 6,
       "rankChange": null,
-      "consecutiveDays": 1,
+      "consecutiveDays": 0,
       "averageScore20d": 86.1,
       "latestScore": 86.1,
       "scoreTrend20d": "資料不足",
       "firstSeenDate": "2026-12-08",
       "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
+      "isCurrent": false,
       "appearanceRate20d": 0.05
     },
     {
@@ -1752,29 +1752,6 @@
       "appearanceRate20d": 0.05
     },
     {
-      "code": "4927",
-      "name": "泰鼎-KY",
-      "market": "上市",
-      "industry": "電子零組件業",
-      "concepts": [
-        "電子零組件業"
-      ],
-      "appearances20d": 1,
-      "averageRank20d": 7.0,
-      "bestRank20d": 7,
-      "latestRank": 7,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 89.1,
-      "latestScore": 89.1,
-      "scoreTrend20d": "資料不足",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-11",
-      "isCurrent": false,
-      "appearanceRate20d": 0.05
-    },
-    {
       "code": "2027",
       "name": "大成鋼",
       "market": "上市",
@@ -1809,15 +1786,15 @@
       "averageRank20d": 7.0,
       "bestRank20d": 7,
       "latestRank": 7,
-      "previousRank": null,
+      "previousRank": 7,
       "rankChange": null,
-      "consecutiveDays": 1,
+      "consecutiveDays": 0,
       "averageScore20d": 86.0,
       "latestScore": 86.0,
       "scoreTrend20d": "資料不足",
       "firstSeenDate": "2026-12-08",
       "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
+      "isCurrent": false,
       "appearanceRate20d": 0.05
     },
     {
@@ -1840,29 +1817,6 @@
       "scoreTrend20d": "資料不足",
       "firstSeenDate": "2026-11-25",
       "lastSeenDate": "2026-11-25",
-      "isCurrent": false,
-      "appearanceRate20d": 0.05
-    },
-    {
-      "code": "4577",
-      "name": "達航科技",
-      "market": "上櫃",
-      "industry": "其他電子業",
-      "concepts": [
-        "其他電子業"
-      ],
-      "appearances20d": 1,
-      "averageRank20d": 8.0,
-      "bestRank20d": 8,
-      "latestRank": 8,
-      "previousRank": null,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 88.9,
-      "latestScore": 88.9,
-      "scoreTrend20d": "資料不足",
-      "firstSeenDate": "2026-11-11",
-      "lastSeenDate": "2026-11-11",
       "isCurrent": false,
       "appearanceRate20d": 0.05
     },
@@ -1970,14 +1924,37 @@
       "averageRank20d": 8.0,
       "bestRank20d": 8,
       "latestRank": 8,
-      "previousRank": null,
+      "previousRank": 8,
       "rankChange": null,
-      "consecutiveDays": 1,
+      "consecutiveDays": 0,
       "averageScore20d": 86.0,
       "latestScore": 86.0,
       "scoreTrend20d": "資料不足",
       "firstSeenDate": "2026-12-08",
       "lastSeenDate": "2026-12-08",
+      "isCurrent": false,
+      "appearanceRate20d": 0.05
+    },
+    {
+      "code": "4541",
+      "name": "晟田",
+      "market": "上櫃",
+      "industry": "其他業",
+      "concepts": [
+        "其他業"
+      ],
+      "appearances20d": 1,
+      "averageRank20d": 8.0,
+      "bestRank20d": 8,
+      "latestRank": 8,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 1,
+      "averageScore20d": 85.0,
+      "latestScore": 85.0,
+      "scoreTrend20d": "資料不足",
+      "firstSeenDate": "2026-12-09",
+      "lastSeenDate": "2026-12-09",
       "isCurrent": true,
       "appearanceRate20d": 0.05
     },
@@ -1993,7 +1970,7 @@
       "averageRank20d": 8.0,
       "bestRank20d": 8,
       "latestRank": 8,
-      "previousRank": 8,
+      "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
       "averageScore20d": 84.8,
@@ -2177,15 +2154,15 @@
       "averageRank20d": 9.0,
       "bestRank20d": 9,
       "latestRank": 9,
-      "previousRank": null,
+      "previousRank": 9,
       "rankChange": null,
-      "consecutiveDays": 1,
+      "consecutiveDays": 0,
       "averageScore20d": 85.7,
       "latestScore": 85.7,
       "scoreTrend20d": "資料不足",
       "firstSeenDate": "2026-12-08",
       "lastSeenDate": "2026-12-08",
-      "isCurrent": true,
+      "isCurrent": false,
       "appearanceRate20d": 0.05
     },
     {
@@ -2208,29 +2185,6 @@
       "scoreTrend20d": "資料不足",
       "firstSeenDate": "2026-12-02",
       "lastSeenDate": "2026-12-02",
-      "isCurrent": false,
-      "appearanceRate20d": 0.05
-    },
-    {
-      "code": "3051",
-      "name": "力特",
-      "market": "上市",
-      "industry": "光電業",
-      "concepts": [
-        "光電業"
-      ],
-      "appearances20d": 1,
-      "averageRank20d": 9.0,
-      "bestRank20d": 9,
-      "latestRank": 9,
-      "previousRank": 9,
-      "rankChange": null,
-      "consecutiveDays": 0,
-      "averageScore20d": 84.4,
-      "latestScore": 84.4,
-      "scoreTrend20d": "資料不足",
-      "firstSeenDate": "2026-12-07",
-      "lastSeenDate": "2026-12-07",
       "isCurrent": false,
       "appearanceRate20d": 0.05
     },
@@ -2258,6 +2212,29 @@
       "appearanceRate20d": 0.05
     },
     {
+      "code": "5202",
+      "name": "力新",
+      "market": "上櫃",
+      "industry": "資訊服務業",
+      "concepts": [
+        "資訊服務業"
+      ],
+      "appearances20d": 1,
+      "averageRank20d": 9.0,
+      "bestRank20d": 9,
+      "latestRank": 9,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 0,
+      "averageScore20d": 82.6,
+      "latestScore": 82.6,
+      "scoreTrend20d": "資料不足",
+      "firstSeenDate": "2026-11-25",
+      "lastSeenDate": "2026-11-25",
+      "isCurrent": false,
+      "appearanceRate20d": 0.05
+    },
+    {
       "code": "4157",
       "name": "太景*-KY",
       "market": "上櫃",
@@ -2278,6 +2255,29 @@
       "firstSeenDate": "2026-11-16",
       "lastSeenDate": "2026-11-16",
       "isCurrent": false,
+      "appearanceRate20d": 0.05
+    },
+    {
+      "code": "6130",
+      "name": "上亞科技",
+      "market": "上櫃",
+      "industry": "生技醫療業",
+      "concepts": [
+        "生技醫療業"
+      ],
+      "appearances20d": 1,
+      "averageRank20d": 10.0,
+      "bestRank20d": 10,
+      "latestRank": 10,
+      "previousRank": null,
+      "rankChange": null,
+      "consecutiveDays": 1,
+      "averageScore20d": 84.8,
+      "latestScore": 84.8,
+      "scoreTrend20d": "資料不足",
+      "firstSeenDate": "2026-12-09",
+      "lastSeenDate": "2026-12-09",
+      "isCurrent": true,
       "appearanceRate20d": 0.05
     },
     {
@@ -2315,7 +2315,7 @@
       "averageRank20d": 10.0,
       "bestRank20d": 10,
       "latestRank": 10,
-      "previousRank": 10,
+      "previousRank": null,
       "rankChange": null,
       "consecutiveDays": 0,
       "averageScore20d": 83.6,
@@ -2350,7 +2350,7 @@
       "appearanceRate20d": 0.05
     }
   ],
-  "run_id": "48115469088",
-  "data_version": "20261208-0123",
+  "run_id": "48261334355",
+  "data_version": "20261209-1640",
   "source_pipeline": "update_all_site_data"
 }
