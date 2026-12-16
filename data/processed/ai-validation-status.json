@@ -2,17 +2,17 @@
   "status": "warning",
   "ok": true,
   "validationVersion": "ai-validation-v1",
-  "generatedAt": "2026-12-16T01:35:42+08:00",
-  "generated_at": "2026-12-16T01:39:17+08:00",
-  "latestValidationUpdateTime": "2026-12-16T01:35:42+08:00",
-  "latestSignalDate": "2026-12-15",
-  "latestEntryDate": "2026-12-14",
-  "latestPriceDate": "2026-12-15",
-  "latestBenchmarkDate": "2026-12-15",
-  "latest_trade_date": "2026-12-15",
-  "completedSignals": 532,
-  "trackingSignals": 125,
-  "d20CompletedSignals": 532,
+  "generatedAt": "2026-12-17T00:22:48+08:00",
+  "generated_at": "2026-12-17T00:28:20+08:00",
+  "latestValidationUpdateTime": "2026-12-17T00:22:48+08:00",
+  "latestSignalDate": "2026-12-16",
+  "latestEntryDate": "2026-12-16",
+  "latestPriceDate": "2026-12-16",
+  "latestBenchmarkDate": "2026-12-16",
+  "latest_trade_date": "2026-12-16",
+  "completedSignals": 539,
+  "trackingSignals": 122,
+  "d20CompletedSignals": 539,
   "missingPriceCount": 0,
   "missingBenchmarkCount": 0,
   "snapshotCoverageGapCount": 5,
@@ -28,6 +28,7 @@
   "lastError": "",
   "failedReasons": [],
   "warnings": [
+    "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out.",
     "歷史 Top 10 快照缺少 5 個交易日；缺口不推定為跌出或連續入榜。"
   ],
   "sourceStatus": [
@@ -75,7 +76,7 @@
       "source": "TWSE TAIEX MI_5MINS_HIST",
       "period": "2026-12",
       "ok": true,
-      "rows": 11,
+      "rows": 12,
       "url": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?date=20261201&response=json",
       "error": ""
     },
@@ -122,10 +123,10 @@
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-07-27",
-      "ok": true,
-      "rows": 10167,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F27&id=&response=json",
-      "error": ""
+      "ok": false,
+      "rows": 0,
+      "url": "",
+      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
     },
     {
       "source": "TWSE exact daily quotes",
@@ -280,6 +281,14 @@
       "error": ""
     },
     {
+      "source": "TPEX exact daily quotes",
+      "period": "2026-08-10",
+      "ok": true,
+      "rows": 10292,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F10&id=&response=json",
+      "error": ""
+    },
+    {
       "source": "TWSE exact daily quotes",
       "period": "2026-08-11",
       "ok": true,
@@ -288,11 +297,27 @@
       "error": ""
     },
     {
+      "source": "TPEX exact daily quotes",
+      "period": "2026-08-11",
+      "ok": true,
+      "rows": 10331,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F11&id=&response=json",
+      "error": ""
+    },
+    {
       "source": "TWSE exact daily quotes",
       "period": "2026-08-12",
       "ok": true,
       "rows": 1340,
       "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260812&type=ALLBUT0999&response=json",
+      "error": ""
+    },
+    {
+      "source": "TPEX exact daily quotes",
+      "period": "2026-08-12",
+      "ok": true,
+      "rows": 10394,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F12&id=&response=json",
       "error": ""
     },
     {
@@ -305,18 +330,26 @@
     },
     {
       "source": "TPEX exact daily quotes",
-      "period": "2026-08-18",
+      "period": "2026-08-13",
       "ok": true,
-      "rows": 10555,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F18&id=&response=json",
+      "rows": 10468,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F13&id=&response=json",
+      "error": ""
+    },
+    {
+      "source": "TWSE exact daily quotes",
+      "period": "2026-08-14",
+      "ok": true,
+      "rows": 1339,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260814&type=ALLBUT0999&response=json",
       "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
-      "period": "2026-08-19",
+      "period": "2026-08-14",
       "ok": true,
-      "rows": 10596,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F19&id=&response=json",
+      "rows": 10483,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F14&id=&response=json",
       "error": ""
     },
     {
@@ -333,22 +366,6 @@
       "ok": true,
       "rows": 10628,
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F20&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-21",
-      "ok": true,
-      "rows": 10578,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F21&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-24",
-      "ok": true,
-      "rows": 10468,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F24&id=&response=json",
       "error": ""
     },
     {
@@ -385,22 +402,22 @@
     },
     {
       "source": "TWSE exact daily quotes",
-      "period": "2026-12-15",
+      "period": "2026-12-16",
       "ok": true,
       "rows": 1362,
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261215&type=ALLBUT0999&response=json",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json",
       "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
-      "period": "2026-12-15",
+      "period": "2026-12-16",
       "ok": true,
-      "rows": 13794,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F15&id=&response=json",
+      "rows": 13759,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F16&id=&response=json",
       "error": ""
     }
   ],
-  "run_id": "49603921468",
-  "data_version": "20261215-0139",
+  "run_id": "49844471989",
+  "data_version": "20261216-0028",
   "source_pipeline": "update_all_site_data"
 }
