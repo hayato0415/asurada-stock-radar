@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "validationVersion": "ai-validation-v1",
-  "updatedAt": "2026-12-18T00:01:02+08:00",
-  "asOfDate": "2026-12-17",
+  "updatedAt": "2026-12-18T03:33:02+08:00",
+  "asOfDate": "2026-12-18",
   "earliestSignalDate": "2026-07-22",
   "calendar": [
     "2026-07-22",
@@ -679040,6 +679040,19 @@
             "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F24&id=&response=json"
           },
           {
+            "date": "2026-07-27",
+            "market": "tpex",
+            "rawPresent": true,
+            "hasTrade": true,
+            "open": 30.7,
+            "high": 31.75,
+            "low": 30.7,
+            "close": 31.65,
+            "volume": 55021,
+            "transactions": 53,
+            "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F27&id=&response=json"
+          },
+          {
             "date": "2026-07-28",
             "market": "tpex",
             "rawPresent": true,
@@ -680341,6 +680354,19 @@
           "volume": 57692,
           "transactions": 57,
           "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F24&id=&response=json"
+        },
+        {
+          "date": "2026-07-27",
+          "market": "tpex",
+          "rawPresent": true,
+          "hasTrade": true,
+          "open": 30.7,
+          "high": 31.75,
+          "low": 30.7,
+          "close": 31.65,
+          "volume": 55021,
+          "transactions": 53,
+          "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F27&id=&response=json"
         },
         {
           "date": "2026-07-28",
@@ -914681,10 +914707,10 @@
         "ok": true,
         "coverageVerified": true,
         "parsedRows": 10167,
-        "requiredRows": 898,
-        "referenceRows": 900,
-        "masterRows": 900,
-        "previousMatchedRows": 898,
+        "requiredRows": 901,
+        "referenceRows": 903,
+        "masterRows": 903,
+        "previousMatchedRows": 897,
         "error": "",
         "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F27&id=&response=json",
         "rows": 10167,
@@ -915667,25 +915693,9 @@
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-07-27",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
-    },
-    {
-      "source": "TWSE exact daily quotes",
-      "period": "2026-12-17",
       "ok": true,
-      "rows": 1363,
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261217&type=ALLBUT0999&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-12-17",
-      "ok": true,
-      "rows": 13764,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F17&id=&response=json",
+      "rows": 10167,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F27&id=&response=json",
       "error": ""
     }
   ],

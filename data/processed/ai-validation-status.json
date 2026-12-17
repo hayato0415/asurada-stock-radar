@@ -2,9 +2,9 @@
   "status": "warning",
   "ok": true,
   "validationVersion": "ai-validation-v1",
-  "generatedAt": "2026-12-17T23:59:13+08:00",
-  "generated_at": "2026-12-18T00:01:14+08:00",
-  "latestValidationUpdateTime": "2026-12-17T23:59:13+08:00",
+  "generatedAt": "2026-12-18T03:32:48+08:00",
+  "generated_at": "2026-12-18T03:33:18+08:00",
+  "latestValidationUpdateTime": "2026-12-18T03:32:48+08:00",
   "latestSignalDate": "2026-12-17",
   "latestEntryDate": "2026-12-17",
   "latestPriceDate": "2026-12-17",
@@ -28,7 +28,6 @@
   "lastError": "",
   "failedReasons": [],
   "warnings": [
-    "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out.",
     "歷史 Top 10 快照缺少 5 個交易日；缺口不推定為跌出或連續入榜。"
   ],
   "sourceStatus": [
@@ -83,29 +82,13 @@
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-07-27",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
-    },
-    {
-      "source": "TWSE exact daily quotes",
-      "period": "2026-12-17",
       "ok": true,
-      "rows": 1363,
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261217&type=ALLBUT0999&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-12-17",
-      "ok": true,
-      "rows": 13764,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F17&id=&response=json",
+      "rows": 10167,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F27&id=&response=json",
       "error": ""
     }
   ],
-  "run_id": "50094926487",
-  "data_version": "20261217-0001",
+  "run_id": "50138947606",
+  "data_version": "20261217-0333",
   "source_pipeline": "update_all_site_data"
 }
