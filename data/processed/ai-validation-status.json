@@ -2,9 +2,9 @@
   "status": "warning",
   "ok": true,
   "validationVersion": "ai-validation-v1",
-  "generatedAt": "2026-12-18T19:40:40+08:00",
-  "generated_at": "2026-12-18T19:50:04+08:00",
-  "latestValidationUpdateTime": "2026-12-18T19:40:40+08:00",
+  "generatedAt": "2026-12-19T03:31:48+08:00",
+  "generated_at": "2026-12-19T03:33:15+08:00",
+  "latestValidationUpdateTime": "2026-12-19T03:31:48+08:00",
   "latestSignalDate": "2026-12-18",
   "latestEntryDate": "2026-12-18",
   "latestPriceDate": "2026-12-18",
@@ -13,7 +13,7 @@
   "completedSignals": 552,
   "trackingSignals": 117,
   "d20CompletedSignals": 552,
-  "missingPriceCount": 2,
+  "missingPriceCount": 0,
   "missingBenchmarkCount": 0,
   "snapshotCoverageGapCount": 5,
   "snapshotCoverageGaps": [
@@ -28,10 +28,6 @@
   "lastError": "",
   "failedReasons": [],
   "warnings": [
-    "Response ended prematurely",
-    "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-    "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out.",
-    "2 筆訊號仍有個股行情缺口或無有效交易。",
     "歷史 Top 10 快照缺少 5 個交易日；缺口不推定為跌出或連續入榜。"
   ],
   "sourceStatus": [
@@ -85,190 +81,70 @@
     },
     {
       "source": "TPEX exact daily quotes",
-      "period": "2026-07-23",
-      "ok": true,
-      "rows": 10169,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F23&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-07-24",
-      "ok": true,
-      "rows": 10122,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F24&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
       "period": "2026-07-27",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "Response ended prematurely"
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-07-28",
       "ok": true,
-      "rows": 10206,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F28&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-07-29",
-      "ok": true,
-      "rows": 10274,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F29&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-07-30",
-      "ok": true,
-      "rows": 10302,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F30&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-07-31",
-      "ok": true,
-      "rows": 10212,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F31&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-03",
-      "ok": true,
-      "rows": 10193,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F03&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-04",
-      "ok": true,
-      "rows": 10221,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F04&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-05",
-      "ok": true,
-      "rows": 10246,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F05&id=&response=json",
+      "rows": 10167,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F27&id=&response=json",
       "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-08-06",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-07",
       "ok": true,
-      "rows": 10270,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F07&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-10",
-      "ok": true,
-      "rows": 10292,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F10&id=&response=json",
-      "error": ""
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-11",
-      "ok": true,
-      "rows": 10331,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F11&id=&response=json",
+      "rows": 10313,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F06&id=&response=json",
       "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-08-12",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-13",
       "ok": true,
-      "rows": 10468,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F13&id=&response=json",
+      "rows": 10394,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F12&id=&response=json",
       "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-08-14",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+      "ok": true,
+      "rows": 10483,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F14&id=&response=json",
+      "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-08-17",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-08-18",
       "ok": true,
-      "rows": 10555,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F18&id=&response=json",
+      "rows": 10506,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F17&id=&response=json",
       "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-08-20",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "ok": true,
+      "rows": 10628,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F20&id=&response=json",
+      "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-08-25",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
-    },
-    {
-      "source": "TPEX exact daily quotes",
-      "period": "2026-12-14",
       "ok": true,
-      "rows": 13764,
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F14&id=&response=json",
+      "rows": 10489,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F25&id=&response=json",
       "error": ""
     },
     {
       "source": "TPEX exact daily quotes",
       "period": "2026-12-18",
-      "ok": false,
-      "rows": 0,
-      "url": "",
-      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+      "ok": true,
+      "rows": 13669,
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F18&id=&response=json",
+      "error": ""
     }
   ],
-  "run_id": "50287401643",
-  "data_version": "20261218-1950",
+  "run_id": "50371905316",
+  "data_version": "20261218-0333",
   "source_pipeline": "update_all_site_data"
 }
