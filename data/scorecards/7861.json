@@ -1,6 +1,6 @@
 {
-  "build_id": "20261219-0330-scorecards",
-  "updated_at": "2026-12-19T03:30:52+08:00",
+  "build_id": "20261219-1902-scorecards",
+  "updated_at": "2026-12-19T19:02:29+08:00",
   "content_latest_at": "2026-12-18",
   "symbol": "7861",
   "name": "貝爾威勒",
@@ -147,10 +147,10 @@
       "key": "chip",
       "label": "籌碼 / 市場交易力道",
       "weight": 25,
-      "score": 0.5,
-      "raw_score": 2.0,
-      "coverage_pct": 33.3,
-      "missing_count": 2,
+      "score": 3.2,
+      "raw_score": 12.8,
+      "coverage_pct": 66.7,
+      "missing_count": 1,
       "rules": [
         {
           "id": "volume",
@@ -166,10 +166,10 @@
           "id": "turnover_chip",
           "label": "週轉率交易力道",
           "source_field": "turnover_rate_pct",
-          "raw_value": null,
+          "raw_value": 3.22,
           "max_score": 10,
-          "score": 0,
-          "missing": true,
+          "score": 2.7,
+          "missing": false,
           "description": "週轉率反映籌碼換手。"
         },
         {
@@ -188,25 +188,25 @@
       "key": "turnover",
       "label": "週轉率 / 交易熱度",
       "weight": 15,
-      "score": 0,
-      "raw_score": 0.0,
-      "coverage_pct": 0.0,
-      "missing_count": 1,
+      "score": 4.0,
+      "raw_score": 26.7,
+      "coverage_pct": 100.0,
+      "missing_count": 0,
       "rules": [
         {
           "id": "turnover_rate",
           "label": "週轉率",
           "source_field": "turnover_rate_pct",
-          "raw_value": null,
+          "raw_value": 3.22,
           "max_score": 15,
-          "score": 0,
-          "missing": true,
+          "score": 4.0,
+          "missing": false,
           "description": "週轉率越高，交易熱度越高；無上市股數時不硬算。"
         }
       ]
     }
   },
-  "total_score": 9.8,
+  "total_score": 16.5,
   "summary": {
     "symbol": "7861",
     "code": "7861",
@@ -218,7 +218,7 @@
     "trade_price": 465.5,
     "change_pct": 0.0,
     "volume": 2353829,
-    "turnover_rate_pct": null,
+    "turnover_rate_pct": 3.22,
     "revenue_million": null,
     "revenue_mom_pct": null,
     "revenue_yoy_pct": null,
@@ -227,19 +227,19 @@
     "financial_period": "2026-11",
     "fundamental_score": 0.0,
     "technical_score": 31.0,
-    "chip_score": 2.0,
-    "turnover_score": 0.0,
+    "chip_score": 12.8,
+    "turnover_score": 26.7,
     "weighted_scores": {
       "fundamental": 0,
       "technical": 9.3,
-      "chip": 0.5,
-      "turnover": 0
+      "chip": 3.2,
+      "turnover": 4.0
     },
-    "total_score": 9.8,
+    "total_score": 16.5,
     "risk_level": "低",
-    "entry_reason": "資料不足，保留於個股查詢檢視。",
-    "data_quality_score": 20.8,
-    "updated_at": "2026-12-19T03:30:52+08:00",
+    "entry_reason": "週轉率 3.22%",
+    "data_quality_score": 54.2,
+    "updated_at": "2026-12-19T19:02:29+08:00",
     "content_latest_at": "2026-12-18",
     "scorecard_path": "data/scorecards/7861.json",
     "news_scoring_included": false,
@@ -252,7 +252,6 @@
     "gross_margin_pct",
     "revenue_mom_pct",
     "revenue_yoy_pct",
-    "turnover_rate_pct",
     "volume_ratio_5d"
   ],
   "data_sources": {
