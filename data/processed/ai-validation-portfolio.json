@@ -2,9 +2,9 @@
   "status": "ok",
   "ok": true,
   "validationVersion": "ai-validation-v1",
-  "generatedAt": "2026-12-23T04:43:22+08:00",
-  "generated_at": "2026-12-23T04:44:42+08:00",
-  "latest_trade_date": "2026-12-22",
+  "generatedAt": "2026-12-24T00:52:08+08:00",
+  "generated_at": "2026-12-24T01:01:21+08:00",
+  "latest_trade_date": "2026-12-23",
   "portfolioRule": "Each first-entry signal cycle is equally weighted and held for a fixed number of valid individual-stock trading days.",
   "calculationDisclosure": {
     "weighting": "Daily equal weight among active first-entry signals.",
@@ -24,7 +24,7 @@
   "holding5": {
     "holdingDays": 5,
     "status": "price_data_incomplete",
-    "signalCount": 672,
+    "signalCount": 677,
     "incompleteSignalCount": 2,
     "incompleteSignals": [
       {
@@ -71,7 +71,7 @@
     "missingPriceRule": "A held position with an official no-trade or unknown-coverage session invalidates the aggregate curve; prices are never carried forward.",
     "summary": {
       "status": "price_data_incomplete",
-      "signalCount": 672,
+      "signalCount": 677,
       "rowsCount": 0,
       "grossReturn": null,
       "netReturn": null,
@@ -85,7 +85,7 @@
   "holding20": {
     "holdingDays": 20,
     "status": "price_data_incomplete",
-    "signalCount": 667,
+    "signalCount": 672,
     "incompleteSignalCount": 7,
     "incompleteSignals": [
       {
@@ -165,7 +165,8 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-22"
+          "2026-12-22",
+          "2026-12-23"
         ]
       }
     ],
@@ -188,7 +189,7 @@
     "missingPriceRule": "A held position with an official no-trade or unknown-coverage session invalidates the aggregate curve; prices are never carried forward.",
     "summary": {
       "status": "price_data_incomplete",
-      "signalCount": 667,
+      "signalCount": 672,
       "rowsCount": 0,
       "grossReturn": null,
       "netReturn": null,
@@ -199,7 +200,7 @@
       "recent20": null
     }
   },
-  "run_id": "51164583974",
-  "data_version": "20261222-0444",
+  "run_id": "51386064081",
+  "data_version": "20261223-0101",
   "source_pipeline": "update_all_site_data"
 }
