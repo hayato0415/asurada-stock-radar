@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "ok": true,
-  "latestTradeDate": "2026-12-23",
-  "latest_trade_date": "2026-12-23",
-  "generatedAt": "2026-12-24T04:28:42+08:00",
-  "generated_at": "2026-12-24T04:29:42+08:00",
+  "latestTradeDate": "2026-12-24",
+  "latest_trade_date": "2026-12-24",
+  "generatedAt": "2026-12-25T04:29:38+08:00",
+  "generated_at": "2026-12-25T04:37:22+08:00",
   "scoreVersion": "official-multifactor-v1",
   "scoreSource": "docs/data/processed/factor-scores.json",
   "weights": {
@@ -22,119 +22,48 @@
     "score_weakening_consecutive_days": 3,
     "single_day_breakout_appearances_5d": 1
   },
-  "historyTradingDays": 101,
-  "validScoreCount": 1932,
+  "historyTradingDays": 102,
+  "validScoreCount": 1951,
   "itemsCount": 10,
   "warnings": [],
   "items": [
     {
       "rank": 1,
-      "code": "7714",
-      "name": "創泓科技",
+      "code": "5353",
+      "name": "台林",
       "market": "上櫃",
-      "industry": "數位雲端",
+      "industry": "通信網路業",
       "concepts": [
-        "數位雲端"
+        "通信網路業"
       ],
-      "close": 272.0,
-      "changePercent": 7.51,
-      "totalScore": 92.3,
-      "fundamentalScore": 81.8,
+      "close": 34.8,
+      "changePercent": 9.61,
+      "totalScore": 91.1,
+      "fundamentalScore": 83.0,
       "technicalScore": 96,
-      "chipScore": 100,
-      "turnoverScore": 92.8,
-      "turnoverRate": 3.1665,
+      "chipScore": 97.1,
+      "turnoverScore": 87.3,
+      "turnoverRate": 0.7611,
       "tradeType": "短線",
       "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 2,
-      "rankChange": 1,
-      "appearances5d": 5,
-      "appearances20d": 8,
-      "consecutiveDays": 5,
+      "previousRank": 10,
+      "rankChange": 9,
+      "appearances5d": 2,
+      "appearances20d": 2,
+      "consecutiveDays": 2,
       "scoreTrend": "上升",
       "entryStatus": "連續入榜",
       "statusLabels": [
         "連續入榜",
-        "排名上升",
-        "穩定入榜"
+        "排名上升"
       ]
     },
     {
       "rank": 2,
-      "code": "6690",
-      "name": "安碁資訊",
-      "market": "上櫃",
-      "industry": "數位雲端",
-      "concepts": [
-        "數位雲端"
-      ],
-      "close": 396.0,
-      "changePercent": 5.6,
-      "totalScore": 91.6,
-      "fundamentalScore": 80.4,
-      "technicalScore": 94.8,
-      "chipScore": 100,
-      "turnoverScore": 93.3,
-      "turnoverRate": 4.1465,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 7,
-      "rankChange": 5,
-      "appearances5d": 4,
-      "appearances20d": 5,
-      "consecutiveDays": 3,
-      "scoreTrend": "下降",
-      "entryStatus": "連續入榜",
-      "statusLabels": [
-        "連續入榜",
-        "排名上升",
-        "穩定入榜"
-      ]
-    },
-    {
-      "rank": 3,
-      "code": "7767",
-      "name": "仁大資訊",
-      "market": "上櫃",
-      "industry": "資訊服務業",
-      "concepts": [
-        "資訊服務業"
-      ],
-      "close": 96.0,
-      "changePercent": 5.15,
-      "totalScore": 91.3,
-      "fundamentalScore": 86.7,
-      "technicalScore": 93.5,
-      "chipScore": 93.2,
-      "turnoverScore": 92.9,
-      "turnoverRate": 3.559,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 2,
-      "appearances20d": 4,
-      "consecutiveDays": 1,
-      "scoreTrend": "上升",
-      "entryStatus": "重返榜",
-      "statusLabels": [
-        "重返榜"
-      ]
-    },
-    {
-      "rank": 4,
       "code": "6588",
       "name": "東典光電",
       "market": "上櫃",
@@ -142,24 +71,166 @@
       "concepts": [
         "通信網路業"
       ],
-      "close": 90.4,
-      "changePercent": 9.98,
-      "totalScore": 90.7,
+      "close": 99.4,
+      "changePercent": 9.96,
+      "totalScore": 91.0,
       "fundamentalScore": 85.4,
       "technicalScore": 88,
       "chipScore": 100,
-      "turnoverScore": 91.5,
-      "turnoverRate": 1.9759,
+      "turnoverScore": 93.3,
+      "turnoverRate": 3.072,
       "tradeType": "短線",
       "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": 4,
+      "rankChange": 2,
+      "appearances5d": 2,
+      "appearances20d": 2,
+      "consecutiveDays": 2,
+      "scoreTrend": "上升",
+      "entryStatus": "連續入榜",
+      "statusLabels": [
+        "連續入榜",
+        "排名上升"
+      ]
+    },
+    {
+      "rank": 3,
+      "code": "8234",
+      "name": "新漢",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業",
+      "concepts": [
+        "電腦及週邊設備業"
+      ],
+      "close": 83.0,
+      "changePercent": 4.93,
+      "totalScore": 90.4,
+      "fundamentalScore": 80.3,
+      "technicalScore": 92.8,
+      "chipScore": 100,
+      "turnoverScore": 89.5,
+      "turnoverRate": 1.159,
+      "tradeType": "短線",
+      "riskLabel": "正常",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 3,
+      "appearances20d": 7,
+      "consecutiveDays": 1,
+      "scoreTrend": "上升",
+      "entryStatus": "重返榜",
+      "statusLabels": [
+        "重返榜",
+        "穩定入榜"
+      ]
+    },
+    {
+      "rank": 4,
+      "code": "4534",
+      "name": "慶騰",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "concepts": [
+        "電機機械"
+      ],
+      "close": 31.7,
+      "changePercent": 9.88,
+      "totalScore": 89.7,
+      "fundamentalScore": 85.4,
+      "technicalScore": 96,
+      "chipScore": 92.3,
+      "turnoverScore": 81.4,
+      "turnoverRate": 0.3426,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
       "previousRank": null,
       "rankChange": null,
       "appearances5d": 1,
       "appearances20d": 1,
+      "consecutiveDays": 1,
+      "scoreTrend": "資料不足",
+      "entryStatus": "新進榜",
+      "statusLabels": [
+        "新進榜",
+        "單日爆發"
+      ]
+    },
+    {
+      "rank": 5,
+      "code": "5388",
+      "name": "中磊",
+      "market": "上市",
+      "industry": "通信網路業",
+      "concepts": [
+        "通信網路業"
+      ],
+      "close": 109.5,
+      "changePercent": 7.35,
+      "totalScore": 89.0,
+      "fundamentalScore": 69.9,
+      "technicalScore": 96,
+      "chipScore": 100,
+      "turnoverScore": 94.9,
+      "turnoverRate": 25.4796,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": 6,
+      "rankChange": 1,
+      "appearances5d": 4,
+      "appearances20d": 4,
+      "consecutiveDays": 4,
+      "scoreTrend": "下降",
+      "entryStatus": "連續入榜",
+      "statusLabels": [
+        "連續入榜",
+        "排名上升",
+        "穩定入榜",
+        "分數轉弱"
+      ]
+    },
+    {
+      "rank": 6,
+      "code": "6922",
+      "name": "宸曜",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業",
+      "concepts": [
+        "電腦及週邊設備業"
+      ],
+      "close": 266.0,
+      "changePercent": 9.92,
+      "totalScore": 88.6,
+      "fundamentalScore": 72.0,
+      "technicalScore": 96,
+      "chipScore": 100,
+      "turnoverScore": 87.9,
+      "turnoverRate": 0.8184,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 1,
+      "appearances20d": 2,
       "consecutiveDays": 1,
       "scoreTrend": "資料不足",
       "entryStatus": "重返榜",
@@ -169,129 +240,61 @@
       ]
     },
     {
-      "rank": 5,
-      "code": "6231",
-      "name": "系微",
+      "rank": 7,
+      "code": "4174",
+      "name": "浩鼎",
       "market": "上櫃",
-      "industry": "資訊服務業",
+      "industry": "生技醫療業",
       "concepts": [
-        "資訊服務業"
+        "生技醫療業"
       ],
-      "close": 285.0,
-      "changePercent": 5.75,
-      "totalScore": 89.5,
-      "fundamentalScore": 76.8,
-      "technicalScore": 95.2,
-      "chipScore": 100,
-      "turnoverScore": 86.0,
-      "turnoverRate": 0.6871,
-      "tradeType": "短線",
-      "riskLabel": "正常",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 2,
-      "appearances20d": 2,
-      "consecutiveDays": 1,
-      "scoreTrend": "上升",
-      "entryStatus": "重返榜",
-      "statusLabels": [
-        "重返榜"
-      ]
-    },
-    {
-      "rank": 6,
-      "code": "5388",
-      "name": "中磊",
-      "market": "上市",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 102.0,
-      "changePercent": 9.44,
-      "totalScore": 89.1,
-      "fundamentalScore": 70.2,
+      "close": 160.0,
+      "changePercent": 9.97,
+      "totalScore": 88.4,
+      "fundamentalScore": 73.2,
       "technicalScore": 96,
       "chipScore": 100,
-      "turnoverScore": 94.9,
-      "turnoverRate": 33.1628,
+      "turnoverScore": 84.3,
+      "turnoverRate": 0.4632,
       "tradeType": "短線",
       "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 6,
-      "rankChange": 0,
-      "appearances5d": 3,
-      "appearances20d": 3,
-      "consecutiveDays": 3,
-      "scoreTrend": "持平",
-      "entryStatus": "連續入榜",
-      "statusLabels": [
-        "連續入榜",
-        "穩定入榜"
-      ]
-    },
-    {
-      "rank": 7,
-      "code": "6263",
-      "name": "普萊德",
-      "market": "上櫃",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 231.5,
-      "changePercent": 6.19,
-      "totalScore": 88.5,
-      "fundamentalScore": 70.3,
-      "technicalScore": 96,
-      "chipScore": 100,
-      "turnoverScore": 90.9,
-      "turnoverRate": 1.7038,
-      "tradeType": "短線",
-      "riskLabel": "正常",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
       "previousRank": null,
       "rankChange": null,
       "appearances5d": 1,
-      "appearances20d": 3,
+      "appearances20d": 2,
       "consecutiveDays": 1,
       "scoreTrend": "資料不足",
       "entryStatus": "重返榜",
       "statusLabels": [
-        "重返榜"
+        "重返榜",
+        "單日爆發"
       ]
     },
     {
       "rank": 8,
-      "code": "6214",
-      "name": "精誠",
+      "code": "3036",
+      "name": "文曄",
       "market": "上市",
-      "industry": "資訊服務業",
+      "industry": "電子通路業",
       "concepts": [
-        "資訊服務業"
+        "電子通路業"
       ],
-      "close": 235.0,
-      "changePercent": 9.81,
-      "totalScore": 88.4,
-      "fundamentalScore": 69.4,
+      "close": 214.5,
+      "changePercent": 8.33,
+      "totalScore": 88.0,
+      "fundamentalScore": 71.4,
       "technicalScore": 96,
-      "chipScore": 100,
-      "turnoverScore": 91.8,
-      "turnoverRate": 2.211,
+      "chipScore": 96.4,
+      "turnoverScore": 91.0,
+      "turnoverRate": 1.5513,
       "tradeType": "短線",
       "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
       "previousRank": null,
@@ -308,25 +311,25 @@
     },
     {
       "rank": 9,
-      "code": "3596",
-      "name": "智易",
+      "code": "9802",
+      "name": "鈺齊-KY",
       "market": "上市",
-      "industry": "通信網路業",
+      "industry": "運動休閒",
       "concepts": [
-        "通信網路業"
+        "運動休閒"
       ],
-      "close": 208.0,
-      "changePercent": 9.76,
-      "totalScore": 87.9,
-      "fundamentalScore": 66.2,
+      "close": 69.0,
+      "changePercent": 6.48,
+      "totalScore": 88.0,
+      "fundamentalScore": 75.3,
       "technicalScore": 96,
-      "chipScore": 100,
-      "turnoverScore": 94.7,
-      "turnoverRate": 11.4413,
+      "chipScore": 94.2,
+      "turnoverScore": 87.0,
+      "turnoverRate": 0.7209,
       "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
+      "riskLabel": "正常",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
       "previousRank": null,
@@ -337,31 +340,30 @@
       "scoreTrend": "資料不足",
       "entryStatus": "新進榜",
       "statusLabels": [
-        "新進榜",
-        "單日爆發"
+        "新進榜"
       ]
     },
     {
       "rank": 10,
-      "code": "5353",
-      "name": "台林",
-      "market": "上櫃",
-      "industry": "通信網路業",
+      "code": "3702",
+      "name": "大聯大",
+      "market": "上市",
+      "industry": "電子通路業",
       "concepts": [
-        "通信網路業"
+        "電子通路業"
       ],
-      "close": 31.75,
-      "changePercent": 9.86,
+      "close": 94.7,
+      "changePercent": 8.23,
       "totalScore": 87.4,
-      "fundamentalScore": 83.0,
-      "technicalScore": 96,
-      "chipScore": 89.5,
-      "turnoverScore": 75.2,
-      "turnoverRate": 0.2189,
+      "fundamentalScore": 73.6,
+      "technicalScore": 88,
+      "chipScore": 100,
+      "turnoverScore": 92.6,
+      "turnoverRate": 2.5559,
       "tradeType": "短線",
       "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
       "previousRank": null,
@@ -380,6 +382,361 @@
   "continuous": [
     {
       "rank": 1,
+      "code": "5353",
+      "name": "台林",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "concepts": [
+        "通信網路業"
+      ],
+      "close": 34.8,
+      "changePercent": 9.61,
+      "totalScore": 91.1,
+      "fundamentalScore": 83.0,
+      "technicalScore": 96,
+      "chipScore": 97.1,
+      "turnoverScore": 87.3,
+      "turnoverRate": 0.7611,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": 10,
+      "rankChange": 9,
+      "appearances5d": 2,
+      "appearances20d": 2,
+      "consecutiveDays": 2,
+      "scoreTrend": "上升",
+      "entryStatus": "連續入榜",
+      "statusLabels": [
+        "連續入榜",
+        "排名上升"
+      ]
+    },
+    {
+      "rank": 2,
+      "code": "6588",
+      "name": "東典光電",
+      "market": "上櫃",
+      "industry": "通信網路業",
+      "concepts": [
+        "通信網路業"
+      ],
+      "close": 99.4,
+      "changePercent": 9.96,
+      "totalScore": 91.0,
+      "fundamentalScore": 85.4,
+      "technicalScore": 88,
+      "chipScore": 100,
+      "turnoverScore": 93.3,
+      "turnoverRate": 3.072,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": 4,
+      "rankChange": 2,
+      "appearances5d": 2,
+      "appearances20d": 2,
+      "consecutiveDays": 2,
+      "scoreTrend": "上升",
+      "entryStatus": "連續入榜",
+      "statusLabels": [
+        "連續入榜",
+        "排名上升"
+      ]
+    },
+    {
+      "rank": 5,
+      "code": "5388",
+      "name": "中磊",
+      "market": "上市",
+      "industry": "通信網路業",
+      "concepts": [
+        "通信網路業"
+      ],
+      "close": 109.5,
+      "changePercent": 7.35,
+      "totalScore": 89.0,
+      "fundamentalScore": 69.9,
+      "technicalScore": 96,
+      "chipScore": 100,
+      "turnoverScore": 94.9,
+      "turnoverRate": 25.4796,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": 6,
+      "rankChange": 1,
+      "appearances5d": 4,
+      "appearances20d": 4,
+      "consecutiveDays": 4,
+      "scoreTrend": "下降",
+      "entryStatus": "連續入榜",
+      "statusLabels": [
+        "連續入榜",
+        "排名上升",
+        "穩定入榜",
+        "分數轉弱"
+      ]
+    }
+  ],
+  "newEntrants": [
+    {
+      "rank": 3,
+      "code": "8234",
+      "name": "新漢",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業",
+      "concepts": [
+        "電腦及週邊設備業"
+      ],
+      "close": 83.0,
+      "changePercent": 4.93,
+      "totalScore": 90.4,
+      "fundamentalScore": 80.3,
+      "technicalScore": 92.8,
+      "chipScore": 100,
+      "turnoverScore": 89.5,
+      "turnoverRate": 1.159,
+      "tradeType": "短線",
+      "riskLabel": "正常",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 3,
+      "appearances20d": 7,
+      "consecutiveDays": 1,
+      "scoreTrend": "上升",
+      "entryStatus": "重返榜",
+      "statusLabels": [
+        "重返榜",
+        "穩定入榜"
+      ]
+    },
+    {
+      "rank": 4,
+      "code": "4534",
+      "name": "慶騰",
+      "market": "上櫃",
+      "industry": "電機機械",
+      "concepts": [
+        "電機機械"
+      ],
+      "close": 31.7,
+      "changePercent": 9.88,
+      "totalScore": 89.7,
+      "fundamentalScore": 85.4,
+      "technicalScore": 96,
+      "chipScore": 92.3,
+      "turnoverScore": 81.4,
+      "turnoverRate": 0.3426,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 1,
+      "appearances20d": 1,
+      "consecutiveDays": 1,
+      "scoreTrend": "資料不足",
+      "entryStatus": "新進榜",
+      "statusLabels": [
+        "新進榜",
+        "單日爆發"
+      ]
+    },
+    {
+      "rank": 6,
+      "code": "6922",
+      "name": "宸曜",
+      "market": "上櫃",
+      "industry": "電腦及週邊設備業",
+      "concepts": [
+        "電腦及週邊設備業"
+      ],
+      "close": 266.0,
+      "changePercent": 9.92,
+      "totalScore": 88.6,
+      "fundamentalScore": 72.0,
+      "technicalScore": 96,
+      "chipScore": 100,
+      "turnoverScore": 87.9,
+      "turnoverRate": 0.8184,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 1,
+      "appearances20d": 2,
+      "consecutiveDays": 1,
+      "scoreTrend": "資料不足",
+      "entryStatus": "重返榜",
+      "statusLabels": [
+        "重返榜",
+        "單日爆發"
+      ]
+    },
+    {
+      "rank": 7,
+      "code": "4174",
+      "name": "浩鼎",
+      "market": "上櫃",
+      "industry": "生技醫療業",
+      "concepts": [
+        "生技醫療業"
+      ],
+      "close": 160.0,
+      "changePercent": 9.97,
+      "totalScore": 88.4,
+      "fundamentalScore": 73.2,
+      "technicalScore": 96,
+      "chipScore": 100,
+      "turnoverScore": 84.3,
+      "turnoverRate": 0.4632,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 1,
+      "appearances20d": 2,
+      "consecutiveDays": 1,
+      "scoreTrend": "資料不足",
+      "entryStatus": "重返榜",
+      "statusLabels": [
+        "重返榜",
+        "單日爆發"
+      ]
+    },
+    {
+      "rank": 8,
+      "code": "3036",
+      "name": "文曄",
+      "market": "上市",
+      "industry": "電子通路業",
+      "concepts": [
+        "電子通路業"
+      ],
+      "close": 214.5,
+      "changePercent": 8.33,
+      "totalScore": 88.0,
+      "fundamentalScore": 71.4,
+      "technicalScore": 96,
+      "chipScore": 96.4,
+      "turnoverScore": 91.0,
+      "turnoverRate": 1.5513,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 1,
+      "appearances20d": 1,
+      "consecutiveDays": 1,
+      "scoreTrend": "資料不足",
+      "entryStatus": "重返榜",
+      "statusLabels": [
+        "重返榜",
+        "單日爆發"
+      ]
+    },
+    {
+      "rank": 9,
+      "code": "9802",
+      "name": "鈺齊-KY",
+      "market": "上市",
+      "industry": "運動休閒",
+      "concepts": [
+        "運動休閒"
+      ],
+      "close": 69.0,
+      "changePercent": 6.48,
+      "totalScore": 88.0,
+      "fundamentalScore": 75.3,
+      "technicalScore": 96,
+      "chipScore": 94.2,
+      "turnoverScore": 87.0,
+      "turnoverRate": 0.7209,
+      "tradeType": "短線",
+      "riskLabel": "正常",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 1,
+      "appearances20d": 1,
+      "consecutiveDays": 1,
+      "scoreTrend": "資料不足",
+      "entryStatus": "新進榜",
+      "statusLabels": [
+        "新進榜"
+      ]
+    },
+    {
+      "rank": 10,
+      "code": "3702",
+      "name": "大聯大",
+      "market": "上市",
+      "industry": "電子通路業",
+      "concepts": [
+        "電子通路業"
+      ],
+      "close": 94.7,
+      "changePercent": 8.23,
+      "totalScore": 87.4,
+      "fundamentalScore": 73.6,
+      "technicalScore": 88,
+      "chipScore": 100,
+      "turnoverScore": 92.6,
+      "turnoverRate": 2.5559,
+      "tradeType": "短線",
+      "riskLabel": "過熱",
+      "dataDate": "2026-12-24",
+      "generatedAt": "2026-12-25T04:29:38+08:00",
+      "scoreVersion": "official-multifactor-v1",
+      "scoreSource": "official_quote_valuation_revenue",
+      "previousRank": null,
+      "rankChange": null,
+      "appearances5d": 1,
+      "appearances20d": 1,
+      "consecutiveDays": 1,
+      "scoreTrend": "資料不足",
+      "entryStatus": "新進榜",
+      "statusLabels": [
+        "新進榜",
+        "單日爆發"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "rank": 1,
       "code": "7714",
       "name": "創泓科技",
       "market": "上櫃",
@@ -401,17 +758,11 @@
       "generatedAt": "2026-12-24T00:50:20+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 2,
-      "rankChange": 1,
-      "appearances5d": 5,
-      "appearances20d": 8,
-      "consecutiveDays": 5,
-      "scoreTrend": "上升",
-      "entryStatus": "連續入榜",
+      "previousRank": 1,
+      "latestRank": null,
+      "entryStatus": "跌出榜",
       "statusLabels": [
-        "連續入榜",
-        "排名上升",
-        "穩定入榜"
+        "跌出榜"
       ]
     },
     {
@@ -437,56 +788,13 @@
       "generatedAt": "2026-12-24T00:50:20+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 7,
-      "rankChange": 5,
-      "appearances5d": 4,
-      "appearances20d": 5,
-      "consecutiveDays": 3,
-      "scoreTrend": "下降",
-      "entryStatus": "連續入榜",
+      "previousRank": 2,
+      "latestRank": null,
+      "entryStatus": "跌出榜",
       "statusLabels": [
-        "連續入榜",
-        "排名上升",
-        "穩定入榜"
+        "跌出榜"
       ]
     },
-    {
-      "rank": 6,
-      "code": "5388",
-      "name": "中磊",
-      "market": "上市",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 102.0,
-      "changePercent": 9.44,
-      "totalScore": 89.1,
-      "fundamentalScore": 70.2,
-      "technicalScore": 96,
-      "chipScore": 100,
-      "turnoverScore": 94.9,
-      "turnoverRate": 33.1628,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 6,
-      "rankChange": 0,
-      "appearances5d": 3,
-      "appearances20d": 3,
-      "consecutiveDays": 3,
-      "scoreTrend": "持平",
-      "entryStatus": "連續入榜",
-      "statusLabels": [
-        "連續入榜",
-        "穩定入榜"
-      ]
-    }
-  ],
-  "newEntrants": [
     {
       "rank": 3,
       "code": "7767",
@@ -510,50 +818,11 @@
       "generatedAt": "2026-12-24T00:50:20+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 2,
-      "appearances20d": 4,
-      "consecutiveDays": 1,
-      "scoreTrend": "上升",
-      "entryStatus": "重返榜",
+      "previousRank": 3,
+      "latestRank": null,
+      "entryStatus": "跌出榜",
       "statusLabels": [
-        "重返榜"
-      ]
-    },
-    {
-      "rank": 4,
-      "code": "6588",
-      "name": "東典光電",
-      "market": "上櫃",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 90.4,
-      "changePercent": 9.98,
-      "totalScore": 90.7,
-      "fundamentalScore": 85.4,
-      "technicalScore": 88,
-      "chipScore": 100,
-      "turnoverScore": 91.5,
-      "turnoverRate": 1.9759,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 1,
-      "appearances20d": 1,
-      "consecutiveDays": 1,
-      "scoreTrend": "資料不足",
-      "entryStatus": "重返榜",
-      "statusLabels": [
-        "重返榜",
-        "單日爆發"
+        "跌出榜"
       ]
     },
     {
@@ -579,15 +848,11 @@
       "generatedAt": "2026-12-24T00:50:20+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 2,
-      "appearances20d": 2,
-      "consecutiveDays": 1,
-      "scoreTrend": "上升",
-      "entryStatus": "重返榜",
+      "previousRank": 5,
+      "latestRank": null,
+      "entryStatus": "跌出榜",
       "statusLabels": [
-        "重返榜"
+        "跌出榜"
       ]
     },
     {
@@ -613,15 +878,11 @@
       "generatedAt": "2026-12-24T00:50:20+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 1,
-      "appearances20d": 3,
-      "consecutiveDays": 1,
-      "scoreTrend": "資料不足",
-      "entryStatus": "重返榜",
+      "previousRank": 7,
+      "latestRank": null,
+      "entryStatus": "跌出榜",
       "statusLabels": [
-        "重返榜"
+        "跌出榜"
       ]
     },
     {
@@ -647,16 +908,11 @@
       "generatedAt": "2026-12-24T00:50:20+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 1,
-      "appearances20d": 1,
-      "consecutiveDays": 1,
-      "scoreTrend": "資料不足",
-      "entryStatus": "重返榜",
+      "previousRank": 8,
+      "latestRank": null,
+      "entryStatus": "跌出榜",
       "statusLabels": [
-        "重返榜",
-        "單日爆發"
+        "跌出榜"
       ]
     },
     {
@@ -682,259 +938,7 @@
       "generatedAt": "2026-12-24T00:50:20+08:00",
       "scoreVersion": "official-multifactor-v1",
       "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 1,
-      "appearances20d": 1,
-      "consecutiveDays": 1,
-      "scoreTrend": "資料不足",
-      "entryStatus": "新進榜",
-      "statusLabels": [
-        "新進榜",
-        "單日爆發"
-      ]
-    },
-    {
-      "rank": 10,
-      "code": "5353",
-      "name": "台林",
-      "market": "上櫃",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 31.75,
-      "changePercent": 9.86,
-      "totalScore": 87.4,
-      "fundamentalScore": 83.0,
-      "technicalScore": 96,
-      "chipScore": 89.5,
-      "turnoverScore": 75.2,
-      "turnoverRate": 0.2189,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-23",
-      "generatedAt": "2026-12-24T00:50:20+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": null,
-      "rankChange": null,
-      "appearances5d": 1,
-      "appearances20d": 1,
-      "consecutiveDays": 1,
-      "scoreTrend": "資料不足",
-      "entryStatus": "新進榜",
-      "statusLabels": [
-        "新進榜",
-        "單日爆發"
-      ]
-    }
-  ],
-  "dropped": [
-    {
-      "rank": 1,
-      "code": "5490",
-      "name": "同亨",
-      "market": "上櫃",
-      "industry": "電腦及週邊設備業",
-      "concepts": [
-        "電腦及週邊設備業"
-      ],
-      "close": 57.2,
-      "changePercent": 7.92,
-      "totalScore": 92.6,
-      "fundamentalScore": 86.7,
-      "technicalScore": 96,
-      "chipScore": 96.6,
-      "turnoverScore": 91.2,
-      "turnoverRate": 1.8134,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-22",
-      "generatedAt": "2026-12-23T04:42:48+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 1,
-      "latestRank": null,
-      "entryStatus": "跌出榜",
-      "statusLabels": [
-        "跌出榜"
-      ]
-    },
-    {
-      "rank": 3,
-      "code": "3704",
-      "name": "合勤控",
-      "market": "上市",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 55.8,
-      "changePercent": 9.84,
-      "totalScore": 89.9,
-      "fundamentalScore": 73.1,
-      "technicalScore": 96,
-      "chipScore": 100,
-      "turnoverScore": 94.8,
-      "turnoverRate": 15.5576,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-22",
-      "generatedAt": "2026-12-23T04:42:48+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 3,
-      "latestRank": null,
-      "entryStatus": "跌出榜",
-      "statusLabels": [
-        "跌出榜"
-      ]
-    },
-    {
-      "rank": 4,
-      "code": "2374",
-      "name": "佳能",
-      "market": "上市",
-      "industry": "光電業",
-      "concepts": [
-        "光電業"
-      ],
-      "close": 64.0,
-      "changePercent": 9.97,
-      "totalScore": 89.6,
-      "fundamentalScore": 72.5,
-      "technicalScore": 96,
-      "chipScore": 100,
-      "turnoverScore": 94.0,
-      "turnoverRate": 6.9372,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-22",
-      "generatedAt": "2026-12-23T04:42:48+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 4,
-      "latestRank": null,
-      "entryStatus": "跌出榜",
-      "statusLabels": [
-        "跌出榜"
-      ]
-    },
-    {
-      "rank": 5,
-      "code": "8050",
-      "name": "廣積",
-      "market": "上櫃",
-      "industry": "電腦及週邊設備業",
-      "concepts": [
-        "電腦及週邊設備業"
-      ],
-      "close": 73.5,
-      "changePercent": 5.6,
-      "totalScore": 89.5,
-      "fundamentalScore": 75.2,
-      "technicalScore": 94.8,
-      "chipScore": 100,
-      "turnoverScore": 89.8,
-      "turnoverRate": 1.3596,
-      "tradeType": "短線",
-      "riskLabel": "正常",
-      "dataDate": "2026-12-22",
-      "generatedAt": "2026-12-23T04:42:48+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 5,
-      "latestRank": null,
-      "entryStatus": "跌出榜",
-      "statusLabels": [
-        "跌出榜"
-      ]
-    },
-    {
-      "rank": 8,
-      "code": "3025",
-      "name": "星通",
-      "market": "上市",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 59.1,
-      "changePercent": 9.85,
-      "totalScore": 88.3,
-      "fundamentalScore": 71.5,
-      "technicalScore": 96,
-      "chipScore": 95.8,
-      "turnoverScore": 93.8,
-      "turnoverRate": 5.8395,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-22",
-      "generatedAt": "2026-12-23T04:42:48+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 8,
-      "latestRank": null,
-      "entryStatus": "跌出榜",
-      "statusLabels": [
-        "跌出榜"
-      ]
-    },
-    {
-      "rank": 9,
-      "code": "6245",
-      "name": "立端",
-      "market": "上櫃",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 160.0,
-      "changePercent": 3.9,
-      "totalScore": 88.3,
-      "fundamentalScore": 75.3,
-      "technicalScore": 89.7,
-      "chipScore": 100,
-      "turnoverScore": 92.1,
-      "turnoverRate": 2.683,
-      "tradeType": "短線",
-      "riskLabel": "過熱",
-      "dataDate": "2026-12-22",
-      "generatedAt": "2026-12-23T04:42:48+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
       "previousRank": 9,
-      "latestRank": null,
-      "entryStatus": "跌出榜",
-      "statusLabels": [
-        "跌出榜"
-      ]
-    },
-    {
-      "rank": 10,
-      "code": "3047",
-      "name": "訊舟",
-      "market": "上市",
-      "industry": "通信網路業",
-      "concepts": [
-        "通信網路業"
-      ],
-      "close": 14.2,
-      "changePercent": 5.97,
-      "totalScore": 88.1,
-      "fundamentalScore": 78.0,
-      "technicalScore": 95.9,
-      "chipScore": 89.3,
-      "turnoverScore": 90.8,
-      "turnoverRate": 1.6714,
-      "tradeType": "短線",
-      "riskLabel": "正常",
-      "dataDate": "2026-12-22",
-      "generatedAt": "2026-12-23T04:42:48+08:00",
-      "scoreVersion": "official-multifactor-v1",
-      "scoreSource": "official_quote_valuation_revenue",
-      "previousRank": 10,
       "latestRank": null,
       "entryStatus": "跌出榜",
       "statusLabels": [
@@ -945,79 +949,97 @@
   "industryConcentration": [
     {
       "name": "通信網路業",
-      "count": 5,
+      "count": 3,
       "stocks": [
+        {
+          "code": "5353",
+          "name": "台林",
+          "rank": 1,
+          "totalScore": 91.1
+        },
         {
           "code": "6588",
           "name": "東典光電",
-          "rank": 4,
-          "totalScore": 90.7
+          "rank": 2,
+          "totalScore": 91.0
         },
         {
           "code": "5388",
           "name": "中磊",
-          "rank": 6,
-          "totalScore": 89.1
+          "rank": 5,
+          "totalScore": 89.0
+        }
+      ]
+    },
+    {
+      "name": "電子通路業",
+      "count": 2,
+      "stocks": [
+        {
+          "code": "3036",
+          "name": "文曄",
+          "rank": 8,
+          "totalScore": 88.0
         },
         {
-          "code": "6263",
-          "name": "普萊德",
-          "rank": 7,
-          "totalScore": 88.5
-        },
-        {
-          "code": "3596",
-          "name": "智易",
-          "rank": 9,
-          "totalScore": 87.9
-        },
-        {
-          "code": "5353",
-          "name": "台林",
+          "code": "3702",
+          "name": "大聯大",
           "rank": 10,
           "totalScore": 87.4
         }
       ]
     },
     {
-      "name": "資訊服務業",
-      "count": 3,
+      "name": "電腦及週邊設備業",
+      "count": 2,
       "stocks": [
         {
-          "code": "7767",
-          "name": "仁大資訊",
+          "code": "8234",
+          "name": "新漢",
           "rank": 3,
-          "totalScore": 91.3
+          "totalScore": 90.4
         },
         {
-          "code": "6231",
-          "name": "系微",
-          "rank": 5,
-          "totalScore": 89.5
-        },
+          "code": "6922",
+          "name": "宸曜",
+          "rank": 6,
+          "totalScore": 88.6
+        }
+      ]
+    },
+    {
+      "name": "生技醫療業",
+      "count": 1,
+      "stocks": [
         {
-          "code": "6214",
-          "name": "精誠",
-          "rank": 8,
+          "code": "4174",
+          "name": "浩鼎",
+          "rank": 7,
           "totalScore": 88.4
         }
       ]
     },
     {
-      "name": "數位雲端",
-      "count": 2,
+      "name": "運動休閒",
+      "count": 1,
       "stocks": [
         {
-          "code": "7714",
-          "name": "創泓科技",
-          "rank": 1,
-          "totalScore": 92.3
-        },
+          "code": "9802",
+          "name": "鈺齊-KY",
+          "rank": 9,
+          "totalScore": 88.0
+        }
+      ]
+    },
+    {
+      "name": "電機機械",
+      "count": 1,
+      "stocks": [
         {
-          "code": "6690",
-          "name": "安碁資訊",
-          "rank": 2,
-          "totalScore": 91.6
+          "code": "4534",
+          "name": "慶騰",
+          "rank": 4,
+          "totalScore": 89.7
         }
       ]
     }
@@ -1025,84 +1047,102 @@
   "themeConcentration": [
     {
       "name": "通信網路業",
-      "count": 5,
+      "count": 3,
       "stocks": [
+        {
+          "code": "5353",
+          "name": "台林",
+          "rank": 1,
+          "totalScore": 91.1
+        },
         {
           "code": "6588",
           "name": "東典光電",
-          "rank": 4,
-          "totalScore": 90.7
+          "rank": 2,
+          "totalScore": 91.0
         },
         {
           "code": "5388",
           "name": "中磊",
-          "rank": 6,
-          "totalScore": 89.1
+          "rank": 5,
+          "totalScore": 89.0
+        }
+      ]
+    },
+    {
+      "name": "電子通路業",
+      "count": 2,
+      "stocks": [
+        {
+          "code": "3036",
+          "name": "文曄",
+          "rank": 8,
+          "totalScore": 88.0
         },
         {
-          "code": "6263",
-          "name": "普萊德",
-          "rank": 7,
-          "totalScore": 88.5
-        },
-        {
-          "code": "3596",
-          "name": "智易",
-          "rank": 9,
-          "totalScore": 87.9
-        },
-        {
-          "code": "5353",
-          "name": "台林",
+          "code": "3702",
+          "name": "大聯大",
           "rank": 10,
           "totalScore": 87.4
         }
       ]
     },
     {
-      "name": "資訊服務業",
-      "count": 3,
+      "name": "電腦及週邊設備業",
+      "count": 2,
       "stocks": [
         {
-          "code": "7767",
-          "name": "仁大資訊",
+          "code": "8234",
+          "name": "新漢",
           "rank": 3,
-          "totalScore": 91.3
+          "totalScore": 90.4
         },
         {
-          "code": "6231",
-          "name": "系微",
-          "rank": 5,
-          "totalScore": 89.5
-        },
+          "code": "6922",
+          "name": "宸曜",
+          "rank": 6,
+          "totalScore": 88.6
+        }
+      ]
+    },
+    {
+      "name": "生技醫療業",
+      "count": 1,
+      "stocks": [
         {
-          "code": "6214",
-          "name": "精誠",
-          "rank": 8,
+          "code": "4174",
+          "name": "浩鼎",
+          "rank": 7,
           "totalScore": 88.4
         }
       ]
     },
     {
-      "name": "數位雲端",
-      "count": 2,
+      "name": "運動休閒",
+      "count": 1,
       "stocks": [
         {
-          "code": "7714",
-          "name": "創泓科技",
-          "rank": 1,
-          "totalScore": 92.3
-        },
+          "code": "9802",
+          "name": "鈺齊-KY",
+          "rank": 9,
+          "totalScore": 88.0
+        }
+      ]
+    },
+    {
+      "name": "電機機械",
+      "count": 1,
+      "stocks": [
         {
-          "code": "6690",
-          "name": "安碁資訊",
-          "rank": 2,
-          "totalScore": 91.6
+          "code": "4534",
+          "name": "慶騰",
+          "rank": 4,
+          "totalScore": 89.7
         }
       ]
     }
   ],
-  "run_id": "51430661269",
-  "data_version": "20261223-0429",
+  "run_id": "51661573413",
+  "data_version": "20261224-0437",
   "source_pipeline": "update_all_site_data"
 }
